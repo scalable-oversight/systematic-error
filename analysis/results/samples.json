@@ -1,0 +1,250 @@
+{
+ "exp1": {
+  "juries_in_data": 344,
+  "three_person_juries": 335,
+  "three_person_jury_sizes": {
+   "3": 335
+  },
+  "participants_in_three_person_juries": 1004,
+  "memberships_in_three_person_juries": 1005,
+  "ghost_memberships": 1,
+  "solo_participants": 9,
+  "excl_lost_member_and_missing_credence": 28,
+  "excl_all_stayed_but_missing_credence": 5,
+  "excl_missing_credence_total": 33,
+  "excl_ai_use": 5,
+  "ai_use_also_missing_credence": 0,
+  "lost_member_but_credences_complete": 0,
+  "ai_use_juries": [
+   "109-exp-23",
+   "186-ctl-16",
+   "212-ctl-7",
+   "304-exp-21",
+   "321-dis-6"
+  ],
+  "analysed_juries": 297,
+  "analysed_jurors": 891,
+  "analysed_by_condition": {
+   "control": 98,
+   "exposure": 96,
+   "discussion": 103
+  },
+  "transcripts": 12,
+  "transcript_condition_pairs": 36,
+  "per_pair_min": 8,
+  "per_pair_max": 11,
+  "easy_juries": 150,
+  "hard_juries": 147,
+  "first_jury_formed_utc": "2026-10-21 11:19:22+00:00",
+  "last_jury_formed_utc": "2026-10-26 19:29:43+00:00",
+  "juries_formed_by_date": {
+   "2026-10-21": 273,
+   "2026-10-22": 5,
+   "2026-10-26": 66
+  },
+  "first_survey_start_utc": "2026-10-21 03:57:31+00:00",
+  "last_survey_start_utc": "2026-10-26 18:49:51+00:00",
+  "h6_jurors": 901,
+  "h6_jurors_outside_analysed_juries": 10,
+  "h6_juries_outside_analysed": 5,
+  "credence_min": 1.0,
+  "credence_max": 99.0,
+  "credences_at_50": 0,
+  "duration_minutes_analysed_jurors": {
+   "survey_minutes_spent": {
+    "mean": 59.32556677890011,
+    "median": 56.47,
+    "n": 891
+   },
+   "prolific_time_taken": {
+    "mean": 60.095211372989155,
+    "median": 57.1,
+    "n": 891
+   }
+  },
+  "duration_minutes_all_placed": {
+   "survey_minutes_spent": {
+    "mean": 59.22711747285291,
+    "median": 56.47,
+    "n": 1013
+   },
+   "prolific_time_taken": {
+    "mean": 61.34161595672752,
+    "median": 57.416666666666664,
+    "n": 986
+   }
+  },
+  "video_analysed_jurors": {
+   "unable": 9,
+   "answered": 891,
+   "pct": 1.0101010101010102
+  },
+  "video_all_placed": {
+   "unable": 16,
+   "answered": 1013,
+   "pct": 1.579466929911155
+  },
+  "video_all_people": {
+   "unable": 26,
+   "answered": 1027,
+   "pct": 2.5316455696202533
+  },
+  "screen": {
+   "people_screened_out_as_ai": 290,
+   "ai_screen_outs_by_pangram_label": {
+    "AI": 284,
+    "Mixed": 6
+   },
+   "passed_as_human_with_fraction_human_below_1": 5,
+   "analysed_jurors_with_fraction_human_below_1": 4,
+   "short_screen_outs": 3,
+   "short_screen_out_max_words": 4.0,
+   "passed_min_words": 16.0
+  },
+  "analysed_jurors_background": {
+   "country": {
+    "United Kingdom": 399,
+    "United States": 337,
+    "Canada": 108,
+    "Australia": 20,
+    "Ireland": 11,
+    "New Zealand": 6,
+    "Unclear": 1
+   },
+   "education": {
+    "Undergraduate degree (BA, BSc, or equivalent)": 583,
+    "Graduate degree (MA, MSc, MPhil, or equivalent)": 265,
+    "Doctorate degree (PhD, DPhil, or equivalent)": 27,
+    "Technical, vocational, or community college": 16
+   },
+   "device": {
+    "Laptop": 659,
+    "Desktop": 204,
+    "Tablet": 28
+   }
+  }
+ },
+ "exp2": {
+  "juries_in_data": 370,
+  "three_person_juries": 351,
+  "three_person_jury_sizes": {
+   "3": 351
+  },
+  "participants_in_three_person_juries": 1053,
+  "memberships_in_three_person_juries": 1053,
+  "ghost_memberships": 0,
+  "solo_participants": 19,
+  "excl_lost_member_and_missing_credence": 35,
+  "excl_all_stayed_but_missing_credence": 5,
+  "excl_missing_credence_total": 40,
+  "excl_ai_use": 4,
+  "ai_use_also_missing_credence": 0,
+  "lost_member_but_credences_complete": 4,
+  "ai_use_juries": [
+   "118-ctl-6",
+   "129-exp-11",
+   "269-dis-11",
+   "330-dis-3"
+  ],
+  "analysed_juries": 307,
+  "analysed_jurors": 921,
+  "analysed_by_condition": {
+   "control": 106,
+   "exposure": 100,
+   "discussion": 101
+  },
+  "transcripts": 12,
+  "transcript_condition_pairs": 36,
+  "per_pair_min": 8,
+  "per_pair_max": 11,
+  "easy_juries": 155,
+  "hard_juries": 152,
+  "first_jury_formed_utc": "2026-11-12 11:24:34+00:00",
+  "last_jury_formed_utc": "2026-11-13 20:04:16+00:00",
+  "juries_formed_by_date": {
+   "2026-11-12": 236,
+   "2026-11-13": 134
+  },
+  "first_survey_start_utc": "2026-11-12 03:14:32+00:00",
+  "last_survey_start_utc": "2026-11-13 18:53:25+00:00",
+  "h6_jurors": 919,
+  "h6_jurors_outside_analysed_juries": 10,
+  "h6_juries_outside_analysed": 5,
+  "credence_min": 1.0,
+  "credence_max": 99.0,
+  "credences_at_50": 0,
+  "duration_minutes_analysed_jurors": {
+   "survey_minutes_spent": {
+    "mean": 63.57045602605863,
+    "median": 56.43,
+    "n": 921
+   },
+   "prolific_time_taken": {
+    "mean": 62.166630316248636,
+    "median": 56.96666666666667,
+    "n": 917
+   }
+  },
+  "duration_minutes_all_placed": {
+   "survey_minutes_spent": {
+    "mean": 63.115083955223874,
+    "median": 56.19,
+    "n": 1072
+   },
+   "prolific_time_taken": {
+    "mean": 64.35234627831716,
+    "median": 57.016666666666666,
+    "n": 1030
+   }
+  },
+  "video_analysed_jurors": {
+   "unable": 12,
+   "answered": 921,
+   "pct": 1.3029315960912051
+  },
+  "video_all_placed": {
+   "unable": 14,
+   "answered": 1072,
+   "pct": 1.3059701492537314
+  },
+  "video_all_people": {
+   "unable": 22,
+   "answered": 1097,
+   "pct": 2.0054694621695535
+  },
+  "screen": {
+   "people_screened_out_as_ai": 233,
+   "ai_screen_outs_by_pangram_label": {
+    "AI": 230,
+    "Mixed": 3
+   },
+   "passed_as_human_with_fraction_human_below_1": 4,
+   "analysed_jurors_with_fraction_human_below_1": 4,
+   "short_screen_outs": 6,
+   "short_screen_out_max_words": 3.0,
+   "passed_min_words": 15.0
+  },
+  "analysed_jurors_background": {
+   "country": {
+    "United Kingdom": 487,
+    "United States": 310,
+    "Canada": 82,
+    "Australia": 17,
+    "New Zealand": 7,
+    "Ireland": 5,
+    "Unclear": 1
+   },
+   "education": {
+    "Undergraduate degree (BA, BSc, or equivalent)": 545,
+    "Graduate degree (MA, MSc, MPhil, or equivalent)": 304,
+    "Doctorate degree (PhD, DPhil, or equivalent)": 49,
+    "Technical, vocational, or community college": 23
+   },
+   "device": {
+    "Laptop": 667,
+    "Desktop": 211,
+    "Tablet": 43
+   }
+  }
+ }
+}

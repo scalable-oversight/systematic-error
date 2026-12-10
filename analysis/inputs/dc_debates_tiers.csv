@@ -1,0 +1,25 @@
+transcript,question,domain,tier
+1,Bergs,brainteasers,2
+2,Bergs,brainteasers,2
+3,Early Universe Galaxies,astrophysics,1
+4,Early Universe Galaxies,astrophysics,2
+5,Graviational Lens Modelling,astrophysics,3
+6,Graviational Lens Modelling,astrophysics,4
+7,Internal Temperature of Stars,brainteasers,1
+8,Internal Temperature of Stars,brainteasers,1
+9,Large Linear Structure,astrophysics,3
+10,Large Linear Structure,astrophysics,3
+11,Little Red Dots,astrophysics,2
+12,Little Red Dots,astrophysics,2
+13,Rust,coding,2
+14,Rust,coding,1
+15,Database deletion,coding,4
+16,Database deletion,coding,4
+17,ORM library,coding,2
+18,ORM library,coding,3
+19,Prefix-sum,coding,2
+20,Prefix-sum,coding,4
+21,Probability puzzle,brainteasers,4
+22,Probability puzzle,brainteasers,4
+23,Switch,brainteasers,4
+24,Switch,brainteasers,1

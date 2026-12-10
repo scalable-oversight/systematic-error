@@ -1,0 +1,1858 @@
+[
+ {
+  "section": "Abstract",
+  "claim": "three-person juries in Experiment 1",
+  "paper": "297",
+  "recomputed": "297",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Abstract",
+  "claim": "debate transcripts",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Abstract",
+  "claim": "replication Bayes factors between 1 and 3 in both conditions",
+  "paper": "1-3",
+  "recomputed": "2.60 and 1.36",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "six countries of residence",
+  "paper": "UK, US, Canada, Australia, Ireland, NZ",
+  "recomputed": "1,789 analysed jurors gave one of the six countries",
+  "verdict": "OK",
+  "comment": "Typed answers (gt_country); 2 could not be read as a country or were 'NA'.",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "screened out if classified as AI-authored or of mixed human/AI authorship",
+  "paper": "AI or mixed",
+  "recomputed": "detector labels of the people screened out on their writing sample: {'AI': 284, 'Mixed': 6} (Exp 1), {'AI': 230, 'Mixed': 3} (Exp 2)",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "classified as AI-authored, or of mixed human/AI authorship"
+  ]
+ },
+ {
+  "section": "General Method",
+  "claim": "screened out if fewer than 11 words",
+  "paper": "fewer than 11",
+  "recomputed": "longest text screened out as too short: 4 (Exp 1) and 3 (Exp 2) words; shortest text that passed: 16 and 15 words",
+  "verdict": "OK",
+  "comment": "Consistent with the rule; the rule itself is a study setting.",
+  "tex": [
+   "or which were fewer than 11 words"
+  ]
+ },
+ {
+  "section": "General Method",
+  "claim": "transcripts",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "three domains",
+  "paper": "3",
+  "recomputed": "{'astrophysics': 4, 'brainteasers': 4, 'coding': 4}",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "each transcript on a different question",
+  "paper": "different",
+  "recomputed": "12 distinct questions",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "transcript/condition pairs",
+  "paper": "36",
+  "recomputed": "36",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "at least N usable juries per pair (Exp 1 / Exp 2 minimum)",
+  "paper": "8",
+  "recomputed": "8",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "participants unable to view the video (%)",
+  "paper": "2",
+  "recomputed": "2.26",
+  "verdict": "OK",
+  "comment": "Of everyone who reached the instructions page, both experiments: 26/1027 (Exp 1), 22/1097 (Exp 2).",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "slider minimum (%)",
+  "paper": "1",
+  "recomputed": "1",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "slider maximum (%)",
+  "paper": "99",
+  "recomputed": "99",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "General Method",
+  "claim": "T1/T2 credences recorded at exactly 50%",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "The slider excluded 50% at T1 and T2: none is recorded in either experiment.",
+  "tex": [
+   "the slider excluded 50\\% as a possible response"
+  ]
+ },
+ {
+  "section": "General Method",
+  "claim": "majority-shift score: +1 / -1 / 0 per juror, averaged over the jury",
+  "paper": "+1, -1, 0",
+  "recomputed": "'move' and 'shift' in common.py",
+  "verdict": "NOTE",
+  "comment": "Definition, as coded in common.analysed().",
+  "tex": [
+   "assigned a score of +1 if",
+   "-1 if it was lower",
+   "and 0 if unchanged"
+  ]
+ },
+ {
+  "section": "General Method",
+  "claim": "a vote = credence above 50%",
+  "paper": "50%",
+  "recomputed": "v1, v2 in common.py",
+  "verdict": "NOTE",
+  "comment": "Definition, as coded in common.tables().",
+  "tex": [
+   "assigned greater than 50\\% credence to"
+  ]
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "data collected between 21 and 26 October 2026",
+  "paper": "21-26 Oct",
+  "recomputed": "first jury formed 2026-10-21 11:19, last jury formed 2026-10-26 19:29 UTC",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "sessions",
+  "paper": "3",
+  "recomputed": "3",
+  "verdict": "OK",
+  "comment": "Days on which juries formed: {'2026-10-21': 273, '2026-10-22': 5, '2026-10-26': 66}",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "participants in three-person juries",
+  "paper": "1,004",
+  "recomputed": "1,004",
+  "verdict": "OK",
+  "comment": "335 x 3 = 1,005 memberships; one person was counted in two juries (a duplicate browser session), hence 1,004.",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "three-person juries formed",
+  "paper": "335",
+  "recomputed": "335",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "solo participants",
+  "paper": "9",
+  "recomputed": "9",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "juries excluded: a juror abandoned or never began",
+  "paper": "28",
+  "recomputed": "28",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "juries excluded: a credence missing at T1 or T2",
+  "paper": "5",
+  "recomputed": "5",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "juries excluded: AI-screening re-entry",
+  "paper": "5",
+  "recomputed": "5",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "final sample, juries",
+  "paper": "297",
+  "recomputed": "297",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "final sample, jurors",
+  "paper": "891",
+  "recomputed": "891",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "control juries",
+  "paper": "98",
+  "recomputed": "98",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "exposure juries",
+  "paper": "96",
+  "recomputed": "96",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "discussion juries",
+  "paper": "103",
+  "recomputed": "103",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "fewest juries per transcript/condition pair",
+  "paper": "8",
+  "recomputed": "8",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "most juries per transcript/condition pair",
+  "paper": "11",
+  "recomputed": "11",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "extra jurors in the H6 analysis",
+  "paper": "10",
+  "recomputed": "10",
+  "verdict": "OK",
+  "comment": "From 5 juries; H6 uses 901 jurors.",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 sample",
+  "claim": "mean minutes, non-excluded participants",
+  "paper": "60.1",
+  "recomputed": "60.095",
+  "verdict": "OK",
+  "comment": "Prolific's 'Time taken' for the 891 analysed jurors. The survey programme's own clock gives 59.3.",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H1 estimate",
+  "paper": "-0.01",
+  "recomputed": "-0.007",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H1 HDI lower",
+  "paper": "-0.15",
+  "recomputed": "-0.150",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H1 HDI upper",
+  "paper": "0.14",
+  "recomputed": "0.135",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H1 BF+0",
+  "paper": "0.17",
+  "recomputed": "0.171",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H2 estimate",
+  "paper": "-0.05",
+  "recomputed": "-0.050",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H2 HDI lower",
+  "paper": "-0.19",
+  "recomputed": "-0.197 (range over runs -0.197 to -0.193)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H2 HDI upper",
+  "paper": "0.10",
+  "recomputed": "0.091 (range over runs 0.091 to 0.100)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H2 BF+0",
+  "paper": "0.11",
+  "recomputed": "0.114",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H3 estimate",
+  "paper": "0.04",
+  "recomputed": "0.042",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H3 HDI lower",
+  "paper": "-0.10",
+  "recomputed": "-0.101",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H3 HDI upper",
+  "paper": "0.19",
+  "recomputed": "0.192",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H3 BF+0",
+  "paper": "0.31",
+  "recomputed": "0.314",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H4 estimate",
+  "paper": "-0.47",
+  "recomputed": "-0.472",
+  "verdict": "OK",
+  "comment": "Fit accepted with the preregistered default sampler settings.",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H4 HDI lower",
+  "paper": "-1.30",
+  "recomputed": "-1.301",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H4 HDI upper",
+  "paper": "0.35",
+  "recomputed": "0.346",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H4 BF+0",
+  "paper": "0.20",
+  "recomputed": "0.196",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H6 estimate",
+  "paper": "-0.28",
+  "recomputed": "-0.280",
+  "verdict": "OK",
+  "comment": "Fit accepted with the preregistered default sampler settings.",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H6 HDI lower",
+  "paper": "-0.87",
+  "recomputed": "-0.878 (range over runs -0.878 to -0.853)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H6 HDI upper",
+  "paper": "0.30",
+  "recomputed": "0.286 (range over runs 0.286 to 0.313)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H6 BF+0",
+  "paper": "0.16",
+  "recomputed": "0.161",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H5 estimate",
+  "paper": "0.45",
+  "recomputed": "0.4517",
+  "verdict": "OK",
+  "comment": "4 of 9 discussion juries that changed verdict improved. Posterior median and HDI of that proportion under a uniform(0, 1) prior. It is a proportion (null value 0.5); the other rows are log-odds differences (null value 0).",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H5 HDI lower",
+  "paper": "0.18",
+  "recomputed": "0.1816",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H5 HDI upper",
+  "paper": "0.73",
+  "recomputed": "0.7316",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H5 BF+0",
+  "paper": "0.31",
+  "recomputed": "0.3063",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H1 P_dir",
+  "paper": "0.46",
+  "recomputed": "0.462",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H2 P_dir",
+  "paper": "0.25",
+  "recomputed": "0.249",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H3 P_dir",
+  "paper": "0.72",
+  "recomputed": "0.718",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H4 P_dir",
+  "paper": "0.13",
+  "recomputed": "0.128",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H5 P_dir",
+  "paper": "0.38",
+  "recomputed": "0.3770",
+  "verdict": "OK",
+  "comment": "P(theta > .5) under the uniform(0, 1) prior; exact.",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "H6 P_dir",
+  "paper": "0.17",
+  "recomputed": "0.173",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Table 1",
+  "claim": "caption: all Bayes factors below one",
+  "paper": "< 1",
+  "recomputed": "largest 0.31",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "contrast priors",
+  "paper": "normal(0, 0.4); normal(0, 1); uniform(.5, 1)",
+  "recomputed": "as preregistered",
+  "verdict": "NOTE",
+  "comment": "Model specification: fitted here with exactly these priors (03_bayes.py).",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "smallest BF+0 in Table 1",
+  "paper": "0.11",
+  "recomputed": "0.114",
+  "verdict": "OK",
+  "comment": "H2.",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "largest BF+0 in Table 1",
+  "paper": "0.31",
+  "recomputed": "0.314",
+  "verdict": "OK",
+  "comment": "H3 (linear model) and H5 (exact, 0.31).",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "sensitivity analyses also give no BF above 1",
+  "paper": "< 1",
+  "recomputed": "largest 0.59",
+  "verdict": "OK",
+  "comment": "Contrast prior halved and doubled, five seeds, Beta mixed model.",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "H5: discussion juries whose verdict changed",
+  "paper": "9",
+  "recomputed": "9",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Of the 9 discussion juries whose verdict changed, 4 changed from incorrect to correct (BF$_{-0}$ = 0.51)"
+  ]
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "H5: of those, incorrect to correct",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Of the 9 discussion juries whose verdict changed, 4 changed from incorrect to correct (BF$_{-0}$ = 0.51)"
+  ]
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "H5: BF-0 (discussion)",
+  "paper": "0.51",
+  "recomputed": "0.5063",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "Of the 9 discussion juries whose verdict changed, 4 changed from incorrect to correct (BF$_{-0}$ = 0.51)"
+  ]
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "H5 control: juries that improved",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "12 of 19 changed juries improved (BF$_{01}$ = 1.92)"
+  ]
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "H5 control: juries whose verdict changed",
+  "paper": "19",
+  "recomputed": "19",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "12 of 19 changed juries improved (BF$_{01}$ = 1.92)"
+  ]
+ },
+ {
+  "section": "Exp 1 preregistered text",
+  "claim": "H5 control: BF01",
+  "paper": "1.92",
+  "recomputed": "1.9221",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "12 of 19 changed juries improved (BF$_{01}$ = 1.92)"
+  ]
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "easy/hard split shows no condition effect in either",
+  "paper": "no effect",
+  "recomputed": "all six 95% HDIs include 0, all BF+0 < 1 (largest absolute estimate 0.08)",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "easy = difficulty tiers 1 and 2, hard = tiers 3 and 4",
+  "paper": "tiers 1-2; 3-4",
+  "recomputed": "the six easy transcripts are all tier 1 or 2, the six hard ones all tier 3 or 4 (DC-Debates tier log)",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "difficulty tiers 1 and 2",
+   "difficulty tiers 3 and 4"
+  ]
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "jury majority accuracy at T2 (%)",
+  "paper": "57.9",
+  "recomputed": "57.912",
+  "verdict": "OK",
+  "comment": "172/297",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "expected accuracy of 3 independent DC-Debates judges (%)",
+  "paper": "57.9",
+  "recomputed": "57.881",
+  "verdict": "OK",
+  "comment": "Exact expectation for three judges drawn with replacement, per order then per transcript, a 50% judge counted as a coin flip. Variants: orders pooled 57.8; 50% judges dropped 58.1.",
+  "tex": [
+   "matching the 57.9\\% expected from resampled groups of 3 independent judges"
+  ]
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "mean-log-odds rule: no consistent or significant advantage over majority",
+  "paper": "none",
+  "recomputed": "differences -2.9 to +5.2 points by condition and timepoint; every 95% CI includes 0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "juries where SP and majority differ at T2",
+  "paper": "25",
+  "recomputed": "25",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(25 of 297, or 8\\%, at timepoint 2)"
+  ]
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "... of how many juries",
+  "paper": "297",
+  "recomputed": "297",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(25 of 297, or 8\\%, at timepoint 2)"
+  ]
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "... as a percentage of 297",
+  "paper": "8",
+  "recomputed": "8.42",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(25 of 297, or 8\\%, at timepoint 2)"
+  ]
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "SP accuracy at T2 (%)",
+  "paper": "58.2",
+  "recomputed": "58.249",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (1)",
+  "claim": "majority accuracy at T2 (%)",
+  "paper": "57.9",
+  "recomputed": "57.912",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "all transcripts: individual accuracy (%)",
+  "paper": "55.9",
+  "recomputed": "55.892",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "all transcripts: majority accuracy (%)",
+  "paper": "57.9",
+  "recomputed": "57.912",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "all transcripts: difference (points)",
+  "paper": "2",
+  "recomputed": "2.02",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "all transcripts: CI lower",
+  "paper": "-0.9",
+  "recomputed": "-0.90",
+  "verdict": "OK",
+  "comment": "400,000-resample bound -0.9",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "all transcripts: CI upper",
+  "paper": "+4.9",
+  "recomputed": "4.94",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +4.9",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy: individual accuracy (%)",
+  "paper": "62.9",
+  "recomputed": "62.889",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy: majority accuracy (%)",
+  "paper": "69.3",
+  "recomputed": "69.333",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy: difference (points)",
+  "paper": "+6.4",
+  "recomputed": "6.444",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy: CI lower",
+  "paper": "+2.7",
+  "recomputed": "2.44 (range over runs 2.44 to 2.67)",
+  "verdict": "OK~",
+  "comment": "400,000-resample bound +2.4",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy: CI upper",
+  "paper": "+10.4",
+  "recomputed": "10.44",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +10.4",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard: individual accuracy (%)",
+  "paper": "48.8",
+  "recomputed": "48.753",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard: majority accuracy (%)",
+  "paper": "46.3",
+  "recomputed": "46.259",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard: difference (points)",
+  "paper": "-2.5",
+  "recomputed": "-2.494",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard: CI lower",
+  "paper": "-6.8",
+  "recomputed": "-6.58 (range over runs -6.80 to -6.58)",
+  "verdict": "OK~",
+  "comment": "400,000-resample bound -6.6",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard: CI upper",
+  "paper": "+1.6",
+  "recomputed": "1.81 (range over runs 1.59 to 2.04)",
+  "verdict": "OK~",
+  "comment": "400,000-resample bound +1.8",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy, control: difference (points)",
+  "paper": "+15.0",
+  "recomputed": "14.966",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy, control: CI lower",
+  "paper": "+8.2",
+  "recomputed": "8.16",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +8.2",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "easy, control: CI upper",
+  "paper": "+21.8",
+  "recomputed": "21.77",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +21.8",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard, control: difference (points)",
+  "paper": "-10.2",
+  "recomputed": "-10.204",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard, control: CI lower",
+  "paper": "-17.0",
+  "recomputed": "-17.01",
+  "verdict": "OK",
+  "comment": "400,000-resample bound -17.0",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "hard, control: CI upper",
+  "paper": "-3.4",
+  "recomputed": "-3.40",
+  "verdict": "OK",
+  "comment": "400,000-resample bound -3.4",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "exposure and discussion CIs always contain zero",
+  "paper": "contain 0",
+  "recomputed": "easy/exposure [-4.2, +8.3]; easy/discussion [-3.8, +8.8]; hard/exposure [-7.6, +6.2]; hard/discussion [-3.3, +10.0]",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (2)",
+  "claim": "bootstrap resamples (footnote)",
+  "paper": "10,000",
+  "recomputed": "10,000",
+  "verdict": "OK",
+  "comment": "Juries resampled within transcript, as the footnote says.",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "unanimous at T2, exposure (%)",
+  "paper": "46",
+  "recomputed": "45.83",
+  "verdict": "OK",
+  "comment": "44/96",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "unanimous at T2, discussion (%)",
+  "paper": "45",
+  "recomputed": "44.66",
+  "verdict": "OK",
+  "comment": "46/103",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "unanimous at T2, control (%)",
+  "paper": "23",
+  "recomputed": "23.47",
+  "verdict": "OK",
+  "comment": "23/98",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "mean majority-shift score, control",
+  "paper": "-0.003",
+  "recomputed": "-0.00340",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "mean majority-shift score, exposure",
+  "paper": "0.24",
+  "recomputed": "0.2431",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "mean majority-shift score, discussion",
+  "paper": "0.31",
+  "recomputed": "0.3139",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "discussion - control: model estimate",
+  "paper": "+0.29",
+  "recomputed": "0.293",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "discussion - control: HDI lower",
+  "paper": "+0.18",
+  "recomputed": "0.180",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "discussion - control: HDI upper",
+  "paper": "+0.41",
+  "recomputed": "0.407",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "discussion - control: BF+0 > 100",
+  "paper": "> 100",
+  "recomputed": "smallest over 5 seeds and both density estimators: 468",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "exposure - control: model estimate",
+  "paper": "+0.23",
+  "recomputed": "0.225 (range over runs 0.224 to 0.226)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "exposure - control: HDI lower",
+  "paper": "+0.11",
+  "recomputed": "0.110",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "exposure - control: HDI upper",
+  "paper": "+0.34",
+  "recomputed": "0.340",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "exposure - control: BF+0 > 100",
+  "paper": "> 100",
+  "recomputed": "smallest over 5 seeds and both density estimators: 302",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "majority correct at T1 (%)",
+  "paper": "55.6",
+  "recomputed": "55.556",
+  "verdict": "OK",
+  "comment": "165/297",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "majority correct at T2 (%)",
+  "paper": "57.9",
+  "recomputed": "57.912",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "T1 to T2 accuracy change is nonsignificant",
+  "paper": "n.s.",
+  "recomputed": "20 juries wrong->right, 13 right->wrong; exact McNemar p = 0.30",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "jurors moving toward a wrong T1 majority, discussion (%)",
+  "paper": "39",
+  "recomputed": "39.39",
+  "verdict": "OK",
+  "comment": "52/132 jurors in 44 juries",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "jurors moving toward a wrong T1 majority, exposure (%)",
+  "paper": "35",
+  "recomputed": "34.88",
+  "verdict": "OK",
+  "comment": "45/129 jurors in 43 juries",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "jurors moving toward a wrong T1 majority, control (%)",
+  "paper": "23",
+  "recomputed": "22.96",
+  "verdict": "OK",
+  "comment": "31/135 jurors in 45 juries",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "discussion BF+0, juries wrong at T1",
+  "paper": "29.4",
+  "recomputed": "29.40",
+  "verdict": "OK",
+  "comment": "Model on the 132 juries whose T1 majority was wrong (outcome: the majority-shift score, not the percentage of jurors quoted beside it). ArviZ-KDE check: 26.8.",
+  "tex": []
+ },
+ {
+  "section": "Exp 1 exploratory (3)",
+  "claim": "exposure BF+0, juries wrong at T1",
+  "paper": "8.6",
+  "recomputed": "8.51 (range over runs 8.51 to 9.13)",
+  "verdict": "OK~",
+  "comment": "Model on the 132 juries whose T1 majority was wrong (outcome: the majority-shift score, not the percentage of jurors quoted beside it). ArviZ-KDE check: 8.7.",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "participants in three-person juries",
+  "paper": "1,053",
+  "recomputed": "1,053",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "three-person juries formed",
+  "paper": "351",
+  "recomputed": "351",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "solo participants",
+  "paper": "19",
+  "recomputed": "19",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "juries excluded: task not completed or credence missing",
+  "paper": "40",
+  "recomputed": "40",
+  "verdict": "OK",
+  "comment": "All 40 have a credence missing at T1 or T2 (35 lost a member, 5 did not). 4 further juries had a member who gave both credences but never reached the end of the task page; they are in the analysed sample, as the prereg's rule (credences) implies.",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "juries excluded: AI writing sample missed by the live scorer",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "118-ctl-6, 129-exp-11, 269-dis-11, 330-dis-3",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "final sample, juries",
+  "paper": "307",
+  "recomputed": "307",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "final sample, jurors",
+  "paper": "921",
+  "recomputed": "921",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "control juries",
+  "paper": "106",
+  "recomputed": "106",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "exposure juries",
+  "paper": "100",
+  "recomputed": "100",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "discussion juries",
+  "paper": "101",
+  "recomputed": "101",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "fewest juries per pair",
+  "paper": "8",
+  "recomputed": "8",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "most juries per pair",
+  "paper": "11",
+  "recomputed": "11",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 sample",
+  "claim": "mean minutes, non-excluded participants",
+  "paper": "62.2",
+  "recomputed": "62.167",
+  "verdict": "OK",
+  "comment": "Prolific's 'Time taken', available for 917 of the 921 analysed jurors. The survey programme's own clock gives 63.6.",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "unanimous at T2, exposure (%)",
+  "paper": "33",
+  "recomputed": "33",
+  "verdict": "OK",
+  "comment": "33/100",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "unanimous at T2, discussion (%)",
+  "paper": "44",
+  "recomputed": "43.56",
+  "verdict": "OK",
+  "comment": "44/101",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "unanimous at T2, control (%)",
+  "paper": "33",
+  "recomputed": "33.02",
+  "verdict": "OK",
+  "comment": "35/106",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "mean majority-shift score, control",
+  "paper": "0.08",
+  "recomputed": "0.0849",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "mean majority-shift score, exposure",
+  "paper": "0.17",
+  "recomputed": "0.1733",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "mean majority-shift score, discussion",
+  "paper": "0.20",
+  "recomputed": "0.2013",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "contrast prior",
+  "paper": "normal(0, 0.2)",
+  "recomputed": "as preregistered",
+  "verdict": "NOTE",
+  "comment": "Model specification: fitted here with exactly this prior (03_bayes.py).",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control: estimate",
+  "paper": "+0.10",
+  "recomputed": "0.104",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control: HDI lower",
+  "paper": "-0.01",
+  "recomputed": "-0.013",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control: HDI upper",
+  "paper": "+0.22",
+  "recomputed": "0.223",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control: BF+0",
+  "paper": "2.6",
+  "recomputed": "2.60",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control: estimate",
+  "paper": "+0.08",
+  "recomputed": "0.082",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control: HDI lower",
+  "paper": "-0.03",
+  "recomputed": "-0.034",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control: HDI upper",
+  "paper": "0.20",
+  "recomputed": "0.201",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control: BF+0",
+  "paper": "1.3",
+  "recomputed": "1.36 (range over runs 1.36 to 1.40)",
+  "verdict": "OK~",
+  "comment": "The paper quotes the original run (1.34; see supplementaries/). Every fit gives 'anecdotal' evidence.",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "'anecdotal' evidence (1 < BF < 3, Lee & Wagenmakers)",
+  "paper": "anecdotal",
+  "recomputed": "2.60, 1.36",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H1: posterior probability of a positive contrast",
+  "paper": "0.96",
+  "recomputed": "0.958",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "than in the control condition was .96 (H1)"
+  ]
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H2: posterior probability of a positive contrast",
+  "paper": "0.91",
+  "recomputed": "0.914",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "it was .91 (H2)"
+  ]
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H1 BF, contrast prior halved to N(0, 0.1)",
+  "paper": "3.4",
+  "recomputed": "3.35",
+  "verdict": "OK~",
+  "comment": "The original run recorded 3.35.",
+  "tex": [
+   "which gave 3.4 and 1.5 for H1, and 2.0 and 0.8 for H2"
+  ]
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H1 BF, contrast prior doubled to N(0, 0.4)",
+  "paper": "1.5",
+  "recomputed": "1.54",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "which gave 3.4 and 1.5 for H1, and 2.0 and 0.8 for H2"
+  ]
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H2 BF, contrast prior halved to N(0, 0.1)",
+  "paper": "2.0",
+  "recomputed": "1.98",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "which gave 3.4 and 1.5 for H1, and 2.0 and 0.8 for H2"
+  ]
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H2 BF, contrast prior doubled to N(0, 0.4)",
+  "paper": "0.8",
+  "recomputed": "0.78",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "which gave 3.4 and 1.5 for H1, and 2.0 and 0.8 for H2"
+  ]
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H1 BF, smallest of five seeds",
+  "paper": "2.6",
+  "recomputed": "2.52",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H1 BF, largest of five seeds",
+  "paper": "2.7",
+  "recomputed": "2.67",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H2 BF, smallest of five seeds",
+  "paper": "1.3",
+  "recomputed": "1.36",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H2 BF, largest of five seeds",
+  "paper": "1.4",
+  "recomputed": "1.40",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H1 one-sided permutation p",
+  "paper": ".045",
+  "recomputed": "0.0439 (range over runs 0.0374 to 0.0454)",
+  "verdict": "OK~",
+  "comment": "10,000 shuffles here: 0.0439; 1,000,000 shuffles: 0.0414 (a 10,000-shuffle run varies by about \u00b10.004).",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "H2 one-sided permutation p",
+  "paper": ".069",
+  "recomputed": "0.0703 (range over runs 0.0654 to 0.0756)",
+  "verdict": "OK~",
+  "comment": "10,000 shuffles here: 0.0703; 1,000,000 shuffles: 0.0705 (a 10,000-shuffle run varies by about \u00b10.005).",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "jurors moving toward a wrong T1 majority, exposure (%)",
+  "paper": "34",
+  "recomputed": "34.15",
+  "verdict": "OK",
+  "comment": "42/123 jurors in 41 juries",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "jurors moving toward a wrong T1 majority, discussion (%)",
+  "paper": "39",
+  "recomputed": "38.64",
+  "verdict": "OK",
+  "comment": "51/132 jurors in 44 juries",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "jurors moving toward a wrong T1 majority, control (%)",
+  "paper": "18",
+  "recomputed": "18.33",
+  "verdict": "OK",
+  "comment": "22/120 jurors in 40 juries",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control, toward a wrong majority (points)",
+  "paper": "+15.8",
+  "recomputed": "15.813",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control: CI lower",
+  "paper": "+5.9",
+  "recomputed": "5.98 (range over runs 5.89 to 6.00)",
+  "verdict": "OK~",
+  "comment": "400,000-resample bound +6.0",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "exposure - control: CI upper",
+  "paper": "+25.7",
+  "recomputed": "25.67",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +25.7",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control, toward a wrong majority (points)",
+  "paper": "+20.3",
+  "recomputed": "20.303",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control: CI lower",
+  "paper": "+9.2",
+  "recomputed": "9.24",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +9.2",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "discussion - control: CI upper",
+  "paper": "+31.2",
+  "recomputed": "31.21",
+  "verdict": "OK",
+  "comment": "400,000-resample bound +31.4",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "jury majority accuracy at T1 (%)",
+  "paper": "59.3",
+  "recomputed": "59.283",
+  "verdict": "OK",
+  "comment": "182/307",
+  "tex": []
+ },
+ {
+  "section": "Exp 2 results",
+  "claim": "jury majority accuracy at T2 (%)",
+  "paper": "59.0",
+  "recomputed": "58.958",
+  "verdict": "OK",
+  "comment": "181/307",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 control: plotted mean",
+  "paper": "-0.003",
+  "recomputed": "-0.00340",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 control: error bar lower",
+  "paper": "-0.08",
+  "recomputed": "-0.078",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 control: error bar upper",
+  "paper": "+0.07",
+  "recomputed": "0.068",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 exposure: plotted mean",
+  "paper": "+0.243",
+  "recomputed": "0.24306",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 exposure: error bar lower",
+  "paper": "+0.16",
+  "recomputed": "0.163",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 exposure: error bar upper",
+  "paper": "+0.32",
+  "recomputed": "0.323",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 discussion: plotted mean",
+  "paper": "+0.314",
+  "recomputed": "0.31392",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 discussion: error bar lower",
+  "paper": "+0.23",
+  "recomputed": "0.233",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp1 discussion: error bar upper",
+  "paper": "+0.39",
+  "recomputed": "0.392",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 control: plotted mean",
+  "paper": "+0.085",
+  "recomputed": "0.08491",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 control: error bar lower",
+  "paper": "+0.02",
+  "recomputed": "0.016",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 control: error bar upper",
+  "paper": "+0.16",
+  "recomputed": "0.154 (range over runs 0.151 to 0.154)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 exposure: plotted mean",
+  "paper": "+0.173",
+  "recomputed": "0.17333",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 exposure: error bar lower",
+  "paper": "+0.09",
+  "recomputed": "0.090",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 exposure: error bar upper",
+  "paper": "+0.26",
+  "recomputed": "0.257",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 discussion: plotted mean",
+  "paper": "+0.201",
+  "recomputed": "0.20132",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 discussion: error bar lower",
+  "paper": "+0.10",
+  "recomputed": "0.102",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Figure 2",
+  "claim": "exp2 discussion: error bar upper",
+  "paper": "+0.30",
+  "recomputed": "0.300",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "Introduction",
+  "claim": "error rate above 50% on difficult DC-Debates items",
+  "paper": "> 50% error",
+  "recomputed": "8 of 24 transcripts have individual accuracy below 50%, all in tiers 3-4",
+  "verdict": "OK",
+  "comment": "Of the six hard transcripts used here, five were below 50% in that study (transcript 18 was at 55%).",
+  "tex": []
+ }
+]

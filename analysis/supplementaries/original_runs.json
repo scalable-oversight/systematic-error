@@ -1,0 +1,427 @@
+{
+ "note": "Diagnostics of the runs the paper reports (see README.md). Bayes factors: logspline and kernel-density estimates of the same runs.",
+ "experiment_1": {
+  "software": "bambi 0.17.2, PyMC 5.28.5, ArviZ 0.23.4; R version 4.2.2 Patched (2022-11-10 r83330) ; logspline 2.1.22 (primary) and ArviZ KDE",
+  "fits": [
+   {
+    "fit": "h1_h3_main",
+    "description": "H1-H3: linear model of jury mean log-odds credence at T2 (Table 1)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000268842111882,
+    "ess_bulk_min": 23424.58057020956,
+    "ess_tail_min": 26550.930187216476,
+    "divergences": 0,
+    "ebfmi": [
+     0.9915607866242743,
+     0.9973504545445472,
+     0.9715311849168264,
+     1.017127540647367
+    ]
+   },
+   {
+    "fit": "h1_h3_prior_0.2",
+    "description": "H1-H3 model, contrast prior halved to normal(0, 0.2)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000448797638278,
+    "ess_bulk_min": 38798.39945545474,
+    "ess_tail_min": 25834.51486436224,
+    "divergences": 0,
+    "ebfmi": [
+     0.9893706093078788,
+     0.9987051797964619,
+     0.9594241597070561,
+     1.0016736610151615
+    ]
+   },
+   {
+    "fit": "h1_h3_prior_0.8",
+    "description": "H1-H3 model, contrast prior doubled to normal(0, 0.8)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0002686464219035,
+    "ess_bulk_min": 28087.781143451153,
+    "ess_tail_min": 26430.473242686225,
+    "divergences": 0,
+    "ebfmi": [
+     0.9757478324869924,
+     1.0235553376945385,
+     0.9899864003390758,
+     1.0186460372430837
+    ]
+   },
+   {
+    "fit": "h1_h3_seed_1",
+    "description": "H1-H3 model, random seed 1",
+    "seed": 1,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0003476209040842,
+    "ess_bulk_min": 25134.859403830935,
+    "ess_tail_min": 26226.665272247297,
+    "divergences": 0,
+    "ebfmi": [
+     1.0043224217798323,
+     1.0061473555459928,
+     0.9922155514747053,
+     1.0138629039845097
+    ]
+   },
+   {
+    "fit": "h1_h3_seed_2",
+    "description": "H1-H3 model, random seed 2",
+    "seed": 2,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000322090640953,
+    "ess_bulk_min": 20386.51832265784,
+    "ess_tail_min": 26170.26345377363,
+    "divergences": 0,
+    "ebfmi": [
+     1.0164663156203746,
+     1.004681966410814,
+     1.0110955822039223,
+     0.991611933610127
+    ]
+   },
+   {
+    "fit": "h1_h3_seed_3",
+    "description": "H1-H3 model, random seed 3",
+    "seed": 3,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.00037726675603,
+    "ess_bulk_min": 23074.83387589332,
+    "ess_tail_min": 26450.25746398245,
+    "divergences": 0,
+    "ebfmi": [
+     1.0185152522685725,
+     1.01205791237398,
+     0.9987314913341174,
+     1.0085348199957809
+    ]
+   },
+   {
+    "fit": "h1_h3_seed_4",
+    "description": "H1-H3 model, random seed 4",
+    "seed": 4,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0004734745515111,
+    "ess_bulk_min": 23325.379190446303,
+    "ess_tail_min": 26145.891995870028,
+    "divergences": 0,
+    "ebfmi": [
+     1.0145948704651988,
+     1.0137630198750682,
+     0.9836594630685305,
+     1.028468956398721
+    ]
+   },
+   {
+    "fit": "h1_h3_beta_mixed_model",
+    "description": "Beta mixed model of individual T2 credences (sensitivity analysis)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000536237725572,
+    "ess_bulk_min": 11213.297082307135,
+    "ess_tail_min": 20618.549485905914,
+    "divergences": 0,
+    "ebfmi": [
+     0.5936559859644434,
+     0.5747479739663666,
+     0.5606273347437243,
+     0.5564167784336786
+    ]
+   },
+   {
+    "fit": "h1_h3_ai_use_juries_kept",
+    "description": "H1-H3 model with the five AI-use juries kept (302 juries)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0006233512767115,
+    "ess_bulk_min": 22355.80953682971,
+    "ess_tail_min": 26471.21594560394,
+    "divergences": 0,
+    "ebfmi": [
+     0.9920685898600359,
+     1.0038670798420617,
+     1.0088545387161574,
+     1.031046462603179
+    ]
+   },
+   {
+    "fit": "h4",
+    "description": "H4: logistic model of a correct jury majority at T2 (Table 1)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0002528042512906,
+    "ess_bulk_min": 39682.99890935299,
+    "ess_tail_min": 27907.481359794074,
+    "divergences": 0,
+    "ebfmi": [
+     0.9763271148181563,
+     1.0064891678216243,
+     1.011789338194942,
+     1.006603479447217
+    ]
+   },
+   {
+    "fit": "h6",
+    "description": "H6: mixed logistic model of individual jurors' votes at T2 (Table 1)",
+    "seed": 20261027,
+    "sampler_settings": "4,000 warmup draws, target_accept 0.95",
+    "accepted": true,
+    "rhat_max": 1.0008802262735514,
+    "ess_bulk_min": 6539.085370715349,
+    "ess_tail_min": 8347.710689160447,
+    "divergences": 0,
+    "ebfmi": [
+     0.848848024561825,
+     0.8776654718752619,
+     0.850777152422919,
+     0.8808500585987096
+    ]
+   },
+   {
+    "fit": "h1_h3_easy_transcripts",
+    "description": "H1-H3 model, easy transcripts only (150 juries)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000141104549923,
+    "ess_bulk_min": 28162.013041018075,
+    "ess_tail_min": 25158.192475660853,
+    "divergences": 0,
+    "ebfmi": [
+     0.9880725952649011,
+     1.0252852541265496,
+     0.9791111822388343,
+     1.0149563009163642
+    ]
+   },
+   {
+    "fit": "h1_h3_hard_transcripts",
+    "description": "H1-H3 model, hard transcripts only (147 juries)",
+    "seed": 20261027,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0005998544517154,
+    "ess_bulk_min": 29634.037009573487,
+    "ess_tail_min": 27332.24755944201,
+    "divergences": 0,
+    "ebfmi": [
+     0.9948916956803533,
+     1.0121647205945443,
+     0.9629535999148627,
+     1.0340303833869517
+    ]
+   }
+  ],
+  "h6_attempts": [
+   {
+    "settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": false,
+    "rhat_max": 1.0007377906548365,
+    "divergences": 4,
+    "ebfmi_min": 0.8608836855064131
+   },
+   {
+    "settings": "target_accept 0.95, warmup 4000",
+    "accepted": true,
+    "rhat_max": 1.0008802262735514,
+    "divergences": 0,
+    "ebfmi_min": 0.848848024561825
+   }
+  ],
+  "h1_h3_bf_range_over_five_seeds": {
+   "H1": [
+    0.167824907967102,
+    0.17129734910520597
+   ],
+   "H2": [
+    0.11314118269297013,
+    0.11543851391107296
+   ],
+   "H3": [
+    0.3118192205720975,
+    0.31598292644576154
+   ]
+  }
+ },
+ "experiment_2": {
+  "software": "bambi 0.17.2, PyMC 5.28.5, ArviZ 0.23.4; R version 4.2.2 Patched (2022-11-10 r83330) ; logspline 2.1.22",
+  "fits": [
+   {
+    "fit": "h1_h2_main",
+    "description": "H1/H2: linear model of the jury majority-shift score (main analysis)",
+    "seed": 20261113,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0004437934536297,
+    "ess_bulk_min": 36372.29533436273,
+    "ess_tail_min": 26274.13156648032,
+    "divergences": 0,
+    "ebfmi": [
+     1.0142421815582112,
+     1.0315658825892853,
+     0.9973006883016191,
+     1.0238991474104524
+    ]
+   },
+   {
+    "fit": "h1_h2_prior_0.1",
+    "description": "Main model, contrast prior halved to normal(0, 0.1)",
+    "seed": 20261113,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0002437925807246,
+    "ess_bulk_min": 50199.10365332542,
+    "ess_tail_min": 27481.013331524435,
+    "divergences": 0,
+    "ebfmi": [
+     1.0092478296932572,
+     1.0411710063718782,
+     0.9846836216907029,
+     0.9927967030106748
+    ]
+   },
+   {
+    "fit": "h1_h2_prior_0.4",
+    "description": "Main model, contrast prior doubled to normal(0, 0.4)",
+    "seed": 20261113,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000420704405145,
+    "ess_bulk_min": 17921.81978653143,
+    "ess_tail_min": 23101.454564833613,
+    "divergences": 0,
+    "ebfmi": [
+     0.9828025753486761,
+     1.022134889817014,
+     1.0058784526548414,
+     1.0225821457054576
+    ]
+   },
+   {
+    "fit": "h1_h2_seed_1",
+    "description": "Main model, random seed 1",
+    "seed": 1,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0004784625817236,
+    "ess_bulk_min": 42649.65059464456,
+    "ess_tail_min": 26455.95154891223,
+    "divergences": 0,
+    "ebfmi": [
+     1.0002826669832305,
+     1.04080093393029,
+     1.0104733247248494,
+     0.9663999867314931
+    ]
+   },
+   {
+    "fit": "h1_h2_seed_2",
+    "description": "Main model, random seed 2",
+    "seed": 2,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000367343798343,
+    "ess_bulk_min": 32789.23280092402,
+    "ess_tail_min": 25604.000517058565,
+    "divergences": 0,
+    "ebfmi": [
+     1.0373256681935297,
+     1.0406017946872717,
+     1.0276479073444413,
+     1.0198504520109417
+    ]
+   },
+   {
+    "fit": "h1_h2_seed_3",
+    "description": "Main model, random seed 3",
+    "seed": 3,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0005795013057517,
+    "ess_bulk_min": 34292.86309223159,
+    "ess_tail_min": 26599.104029809285,
+    "divergences": 0,
+    "ebfmi": [
+     1.0065985638933779,
+     1.0027399342920822,
+     1.0245565740473523,
+     1.0006057201811382
+    ]
+   },
+   {
+    "fit": "h1_h2_seed_4",
+    "description": "Main model, random seed 4",
+    "seed": 4,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.000391362701264,
+    "ess_bulk_min": 32836.813148740184,
+    "ess_tail_min": 26506.19274228596,
+    "divergences": 0,
+    "ebfmi": [
+     1.0182455012071085,
+     1.001222402601349,
+     0.9900158654636965,
+     1.036460695773943
+    ]
+   },
+   {
+    "fit": "h1_h2_log_odds_outcome",
+    "description": "Main model with the log-odds outcome (sensitivity analysis)",
+    "seed": 20261113,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0002575514624408,
+    "ess_bulk_min": 27123.74842139479,
+    "ess_tail_min": 26589.02295747042,
+    "divergences": 0,
+    "ebfmi": [
+     1.0229311226179105,
+     1.0183110176456391,
+     0.9956764944779367,
+     1.0255721670642433
+    ]
+   },
+   {
+    "fit": "h1_h2_ai_use_juries_kept",
+    "description": "Main model with the four AI-use juries kept (311 juries)",
+    "seed": 20261113,
+    "sampler_settings": "2,000 warmup draws, target_accept 0.90",
+    "accepted": true,
+    "rhat_max": 1.0003515623995174,
+    "ess_bulk_min": 35459.92905516985,
+    "ess_tail_min": 26032.522054401936,
+    "divergences": 0,
+    "ebfmi": [
+     1.035187706700765,
+     1.0359412776625128,
+     0.9892688213771439,
+     1.0165918787504127
+    ]
+   }
+  ],
+  "main_bayes_factors": {
+   "H1": {
+    "bf_logspline": 2.6031126586407973,
+    "bf_kde": 2.4777380376856444
+   },
+   "H2": {
+    "bf_logspline": 1.3401910791357565,
+    "bf_kde": 1.3231211306891093
+   }
+  }
+ }
+}

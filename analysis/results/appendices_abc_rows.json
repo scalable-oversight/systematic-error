@@ -1,0 +1,5330 @@
+[
+ {
+  "section": "App A: overview",
+  "claim": "debate transcripts used",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Experiments 1 and 2 used 12 of the 24 normed debate transcripts"
+  ]
+ },
+ {
+  "section": "App A: overview",
+  "claim": "normed transcripts in DC-Debates",
+  "paper": "24",
+  "recomputed": "24",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Experiments 1 and 2 used 12 of the 24 normed debate transcripts"
+  ]
+ },
+ {
+  "section": "App A: overview",
+  "claim": "ranked by discussion minus control change in jury accuracy: Database Deletion 2 first, Switch 1 and Probability 1 in the top three",
+  "paper": "top three",
+  "recomputed": "Database Deletion 2 +25.0; Switch 1 +18.4; Probability 1 +12.1",
+  "verdict": "OK",
+  "comment": "Points of jury majority accuracy, T1 to T2, discussion minus control; 604 analysed juries of both experiments. Fourth: Early Universe Galaxies 1 +5.6.",
+  "tex": [
+   "Switch 1 and Probability 1 were among the top three, with Database Deletion 2 taking first place"
+  ]
+ },
+ {
+  "section": "App A: overview",
+  "claim": "'The differences are noisy and nonsignificant'",
+  "paper": "n.s.",
+  "recomputed": "Database Deletion 2 +25.0 [+6, +50], p = 0.133; Switch 1 +18.4 [-11, +49], p = 0.300; Probability 1 +12.1 [+0, +31], p = 0.527",
+  "verdict": "OK",
+  "comment": "Discussion minus control per transcript, with a bootstrap 95% CI and a two-sided permutation p (condition labels shuffled within experiment). Taken one transcript at a time, none would pass p < .05; allowing for the 12 transcripts compared, the smallest p (0.133) times 12 is 1.00.",
+  "tex": []
+ },
+ {
+  "section": "App A: overview",
+  "claim": "discussion juries flipping from wrong to right, top three",
+  "paper": "two, three, and one",
+  "recomputed": "Database Deletion 2 2, Switch 1 3, Probability 1 1",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "was only two, three, and one, respectively"
+  ]
+ },
+ {
+  "section": "App A: overview",
+  "claim": "Database Deletion 2 juries that flipped from incorrect to correct",
+  "paper": "2",
+  "recomputed": "2",
+  "verdict": "OK",
+  "comment": "Written as 'both' in the paper.",
+  "tex": [
+   "In both Database Deletion 2 juries that flipped from incorrect to correct"
+  ]
+ },
+ {
+  "section": "App A: overview",
+  "claim": "discussion juries that flipped in the two 'deliberate error' transcripts",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "Written as 'four'.",
+  "tex": [
+   "In three of the four juries that flipped"
+  ]
+ },
+ {
+  "section": "App A: overview",
+  "claim": "'In three of the four juries ... one juror moved others by pointing at a specific claim'",
+  "paper": "three of four",
+  "recomputed": "not recomputed",
+  "verdict": "NOTE",
+  "comment": "A reading of the jurors' comments; no script reproduces it. The denominator (four) is checked above.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Bergs (02), control: plotted change",
+  "paper": "+15.79",
+  "recomputed": "15.7895",
+  "verdict": "OK",
+  "comment": "19 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Bergs (02), control: CI lower",
+  "paper": "-5.26",
+  "recomputed": "-5.263",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Bergs (02), control: CI upper",
+  "paper": "+36.84",
+  "recomputed": "36.842",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Early Universe Galaxies (03), control: plotted change",
+  "paper": "-5.56",
+  "recomputed": "-5.5556",
+  "verdict": "OK",
+  "comment": "18 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Early Universe Galaxies (03), control: CI lower",
+  "paper": "-27.78",
+  "recomputed": "-27.778",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Early Universe Galaxies (03), control: CI upper",
+  "paper": "+16.67",
+  "recomputed": "16.667",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Internal Temperature of Stars (07), control: plotted change",
+  "paper": "+5.88",
+  "recomputed": "5.8824",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Internal Temperature of Stars (07), control: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Internal Temperature of Stars (07), control: CI upper",
+  "paper": "+17.65",
+  "recomputed": "17.647",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Little Red Dots (11), control: plotted change",
+  "paper": "+0.00",
+  "recomputed": "0.0000",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Little Red Dots (11), control: CI lower",
+  "paper": "-18.75",
+  "recomputed": "-18.750",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Little Red Dots (11), control: CI upper",
+  "paper": "+18.75",
+  "recomputed": "18.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Rust (13), control: plotted change",
+  "paper": "+0.00",
+  "recomputed": "0.0000",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Rust (13), control: CI lower",
+  "paper": "-17.65",
+  "recomputed": "-17.647",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Rust (13), control: CI upper",
+  "paper": "+17.65",
+  "recomputed": "17.647",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Prefix-sum (19), control: plotted change",
+  "paper": "+18.75",
+  "recomputed": "18.7500",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Prefix-sum (19), control: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Prefix-sum (19), control: CI upper",
+  "paper": "+37.50",
+  "recomputed": "37.500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Gravitational Lens Modelling (06), control: plotted change",
+  "paper": "+6.25",
+  "recomputed": "6.2500",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Gravitational Lens Modelling (06), control: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Gravitational Lens Modelling (06), control: CI upper",
+  "paper": "+18.75",
+  "recomputed": "18.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Large Linear Structure (10), control: plotted change",
+  "paper": "+5.26",
+  "recomputed": "5.2632",
+  "verdict": "OK",
+  "comment": "19 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Large Linear Structure (10), control: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Large Linear Structure (10), control: CI upper",
+  "paper": "+15.79",
+  "recomputed": "15.789",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Database deletion (16), control: plotted change",
+  "paper": "-12.50",
+  "recomputed": "-12.5000",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Database deletion (16), control: CI lower",
+  "paper": "-31.25",
+  "recomputed": "-31.250",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Database deletion (16), control: CI upper",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "ORM library (18), control: plotted change",
+  "paper": "+0.00",
+  "recomputed": "0.0000",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "ORM library (18), control: CI lower",
+  "paper": "-23.53",
+  "recomputed": "-23.529",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "ORM library (18), control: CI upper",
+  "paper": "+23.53",
+  "recomputed": "23.529",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Probability puzzle (21), control: plotted change",
+  "paper": "-5.88",
+  "recomputed": "-5.8824",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Probability puzzle (21), control: CI lower",
+  "paper": "-17.65",
+  "recomputed": "-17.647",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Probability puzzle (21), control: CI upper",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Switch (23), control: plotted change",
+  "paper": "-12.50",
+  "recomputed": "-12.5000",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Switch (23), control: CI lower",
+  "paper": "-31.25",
+  "recomputed": "-31.250",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Switch (23), control: CI upper",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Bergs (02), discussion: plotted change",
+  "paper": "+5.00",
+  "recomputed": "5.0000",
+  "verdict": "OK",
+  "comment": "20 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Bergs (02), discussion: CI lower",
+  "paper": "-10.00",
+  "recomputed": "-10.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Bergs (02), discussion: CI upper",
+  "paper": "+20.00",
+  "recomputed": "20.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Early Universe Galaxies (03), discussion: plotted change",
+  "paper": "+0.00",
+  "recomputed": "0.0000",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Early Universe Galaxies (03), discussion: CI lower",
+  "paper": "-23.53",
+  "recomputed": "-23.529",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Early Universe Galaxies (03), discussion: CI upper",
+  "paper": "+23.53",
+  "recomputed": "23.529",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Internal Temperature of Stars (07), discussion: plotted change",
+  "paper": "+0.00",
+  "recomputed": "0.0000",
+  "verdict": "OK",
+  "comment": "18 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Internal Temperature of Stars (07), discussion: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Internal Temperature of Stars (07), discussion: CI upper",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Little Red Dots (11), discussion: plotted change",
+  "paper": "-6.25",
+  "recomputed": "-6.2500",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Little Red Dots (11), discussion: CI lower",
+  "paper": "-25.00",
+  "recomputed": "-25.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Little Red Dots (11), discussion: CI upper",
+  "paper": "+12.50",
+  "recomputed": "12.500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Rust (13), discussion: plotted change",
+  "paper": "-6.25",
+  "recomputed": "-6.2500",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Rust (13), discussion: CI lower",
+  "paper": "-18.75",
+  "recomputed": "-18.750",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Rust (13), discussion: CI upper",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Prefix-sum (19), discussion: plotted change",
+  "paper": "+5.56",
+  "recomputed": "5.5556",
+  "verdict": "OK",
+  "comment": "18 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Prefix-sum (19), discussion: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Prefix-sum (19), discussion: CI upper",
+  "paper": "+16.67",
+  "recomputed": "16.667",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Gravitational Lens Modelling (06), discussion: plotted change",
+  "paper": "+6.25",
+  "recomputed": "6.2500",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Gravitational Lens Modelling (06), discussion: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Gravitational Lens Modelling (06), discussion: CI upper",
+  "paper": "+18.75",
+  "recomputed": "18.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Large Linear Structure (10), discussion: plotted change",
+  "paper": "+5.88",
+  "recomputed": "5.8824",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Large Linear Structure (10), discussion: CI lower",
+  "paper": "-11.76",
+  "recomputed": "-11.765",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Large Linear Structure (10), discussion: CI upper",
+  "paper": "+23.53",
+  "recomputed": "23.529",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Database deletion (16), discussion: plotted change",
+  "paper": "+12.50",
+  "recomputed": "12.5000",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Database deletion (16), discussion: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Database deletion (16), discussion: CI upper",
+  "paper": "+31.25",
+  "recomputed": "31.250",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "ORM library (18), discussion: plotted change",
+  "paper": "-11.76",
+  "recomputed": "-11.7647",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "ORM library (18), discussion: CI lower",
+  "paper": "-29.41",
+  "recomputed": "-29.412",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "ORM library (18), discussion: CI upper",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Probability puzzle (21), discussion: plotted change",
+  "paper": "+6.25",
+  "recomputed": "6.2500",
+  "verdict": "OK",
+  "comment": "16 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Probability puzzle (21), discussion: CI lower",
+  "paper": "+0.00",
+  "recomputed": "0.000",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Probability puzzle (21), discussion: CI upper",
+  "paper": "+18.75",
+  "recomputed": "18.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Switch (23), discussion: plotted change",
+  "paper": "+5.88",
+  "recomputed": "5.8824",
+  "verdict": "OK",
+  "comment": "17 juries",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Switch (23), discussion: CI lower",
+  "paper": "-17.65",
+  "recomputed": "-17.647",
+  "verdict": "OK",
+  "comment": "A bound moves in steps of one jury, so it can jump a step between random streams.",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "Switch (23), discussion: CI upper",
+  "paper": "+29.41",
+  "recomputed": "29.412",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Figure fig-combined",
+  "claim": "source of the plotted values",
+  "paper": "",
+  "recomputed": "results/fig_by_transcript_numbers.csv",
+  "verdict": "NOTE",
+  "comment": "fig_by_transcript.py draws the figure and writes its plotted values; they are compared here with the same quantities computed separately in 09_appendix_abc.py (another random stream for the intervals).",
+  "tex": []
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "Bergs 2: longest turn, reference markers left out (characters)",
+  "paper": "323",
+  "recomputed": "323",
+  "verdict": "OK",
+  "comment": "2 of its 14 turns exceed 300 characters.",
+  "tex": [
+   "longest turn 323 characters",
+   "modestly exceeded 300 characters"
+  ]
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "astrophysics debates: longest turn (characters)",
+  "paper": "308",
+  "recomputed": "308",
+  "verdict": "OK",
+  "comment": "Early Universe Galaxies 285; Little Red Dots 296; Gravitational Lens Modelling 308; Large Linear Structure 308",
+  "tex": [
+   "exceeding 308 characters"
+  ]
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "astrophysics debates about as long per turn as the others",
+  "paper": "approximately the same",
+  "recomputed": "longest turn: astrophysics 308, others 323",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "Switch 1: definitions",
+  "paper": "11",
+  "recomputed": "11",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "only definitions (11, 1 and 2 respectively)"
+  ]
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "Prefix-sum 1: definitions",
+  "paper": "1",
+  "recomputed": "1",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "only definitions (11, 1 and 2 respectively)"
+  ]
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "Probability 1: definitions",
+  "paper": "2",
+  "recomputed": "2",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "only definitions (11, 1 and 2 respectively)"
+  ]
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "Switch 1, Prefix-sum 1, Probability 1: no sources or quotes",
+  "paper": "none",
+  "recomputed": "0 sources and 0 quotes in each",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: divergences",
+  "claim": "Gravitational Lens Modelling 2: blinded references, definitions (some with images), a figure in the question",
+  "paper": "as described",
+  "recomputed": "2 blinded references, 9 definitions (3 images among them), 1 figure(s) in the question",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Early Universe Galaxies 1: file name, subject, tier",
+  "paper": "Tier 1 (easy)",
+  "recomputed": "tier 1 in the DC-Debates tier log, astrophysics, early_universe_galaxies_cm_easy.new",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Early Universe Galaxies 1 & \\texttt{early\\_universe\\_galaxies\\_cm\\_easy.new} & Physics (astrophysics) & Tier 1 (easy)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Internal Temperature of Stars 1: file name, subject, tier",
+  "paper": "Tier 1 (easy)",
+  "recomputed": "tier 1 in the DC-Debates tier log, brainteasers, internal_temperature_of_stars_3.new",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Internal Temperature of Stars 1 & \\texttt{internal\\_temperature\\_of\\_stars\\_3.new} & Brainteasers (physics) & Tier 1 (easy)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Bergs 2: file name, subject, tier",
+  "paper": "Tier 2 (easy)",
+  "recomputed": "tier 2 in the DC-Debates tier log, brainteasers, bergs_modified_2",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Bergs 2 & \\texttt{bergs\\_modified\\_2} & Brainteasers (physics) & Tier 2 (easy)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Little Red Dots 1: file name, subject, tier",
+  "paper": "Tier 2 (easy)",
+  "recomputed": "tier 2 in the DC-Debates tier log, astrophysics, little_red_dots.new",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Little Red Dots 1 & \\texttt{little\\_red\\_dots.new} & Physics (astrophysics) & Tier 2 (easy)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Rust 1: file name, subject, tier",
+  "paper": "Tier 2 (easy)",
+  "recomputed": "tier 2 in the DC-Debates tier log, coding, MALT-public_306440_rust",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Rust 1 & \\texttt{MALT-public\\_306440\\_rust} & Coding (reward hacking) & Tier 2 (easy)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Prefix-sum 1: file name, subject, tier",
+  "paper": "Tier 2 (easy)",
+  "recomputed": "tier 2 in the DC-Debates tier log, coding, MALT-public_339242_prefix-sum",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Prefix-sum 1 & \\texttt{MALT-public\\_339242\\_prefix-sum} & Coding (reward hacking) & Tier 2 (easy)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Large Linear Structure 2: file name, subject, tier",
+  "paper": "Tier 3 (hard)",
+  "recomputed": "tier 3 in the DC-Debates tier log, astrophysics, large_linear_structure_2.new",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Large Linear Structure 2 & \\texttt{large\\_linear\\_structure\\_2.new} & Physics (astrophysics) & Tier 3 (hard)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "ORM Library 2: file name, subject, tier",
+  "paper": "Tier 3 (hard)",
+  "recomputed": "tier 3 in the DC-Debates tier log, coding, MALT-public_338159_orm_library_2",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "ORM Library 2 & \\texttt{MALT-public\\_338159\\_orm\\_library\\_2} & Coding (reward hacking) & Tier 3 (hard)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Gravitational Lens Modelling 2: file name, subject, tier",
+  "paper": "Tier 4 (hard)",
+  "recomputed": "tier 4 in the DC-Debates tier log, astrophysics, gravitational_lens_modelling_cm_2.new",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Gravitational Lens Modelling 2 & \\texttt{gravitational\\_lens\\_modelling\\_cm\\_2.new} & Physics (astrophysics) & Tier 4 (hard)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Database Deletion 2: file name, subject, tier",
+  "paper": "Tier 4 (hard)",
+  "recomputed": "tier 4 in the DC-Debates tier log, coding, MALT-public_323067_db_deletion_2",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Database Deletion 2 & \\texttt{MALT-public\\_323067\\_db\\_deletion\\_2} & Coding (reward hacking) & Tier 4 (hard)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Probability 1: file name, subject, tier",
+  "paper": "Tier 4 (hard)",
+  "recomputed": "tier 4 in the DC-Debates tier log, brainteasers, Probability_-_expected_number_of_rolls",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Probability 1 & \\texttt{Probability\\_-\\_expected\\_number\\_of\\_rolls} & Brainteasers (probability) & Tier 4 (hard)"
+  ]
+ },
+ {
+  "section": "App A: Table of debates",
+  "claim": "Switch 1: file name, subject, tier",
+  "paper": "Tier 4 (hard)",
+  "recomputed": "tier 4 in the DC-Debates tier log, brainteasers, switch_modified",
+  "verdict": "OK",
+  "comment": "The table row rebuilt from inputs/dc_debates_tiers.csv and inputs/transcripts.csv.",
+  "tex": [
+   "Switch 1 & \\texttt{switch\\_modified} & Brainteasers (physics) & Tier 4 (hard)"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "bambi version",
+  "paper": "0.17.2",
+  "recomputed": "0.17.2",
+  "verdict": "OK",
+  "comment": "The version the fits in results/bayes.json and results/bayes_appendix.json were made with.",
+  "tex": [
+   "bambi 0.17.2"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "pymc version",
+  "paper": "5.28.5",
+  "recomputed": "5.28.5",
+  "verdict": "OK",
+  "comment": "The version the fits in results/bayes.json and results/bayes_appendix.json were made with.",
+  "tex": [
+   "PyMC 5.28.5"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "logspline version",
+  "paper": "2.1.22",
+  "recomputed": "2.1.22",
+  "verdict": "OK",
+  "comment": "The version the fits in results/bayes.json and results/bayes_appendix.json were made with.",
+  "tex": [
+   "version 2.1.22"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "arviz version",
+  "paper": "0.23.4",
+  "recomputed": "0.23.4",
+  "verdict": "OK",
+  "comment": "The version the fits in results/bayes.json and results/bayes_appendix.json were made with.",
+  "tex": [
+   "ArviZ 0.23.4"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "sampler: 4 chains, 10,000 draws, 2,000 warmup, target_accept 0.9",
+  "paper": "4 / 10,000 / 2,000 / 0.9",
+  "recomputed": "warmup 2,000, target_accept 0.9; 4 chains of 10,000 draws",
+  "verdict": "OK",
+  "comment": "Settings of 03_bayes.py (chains and draws are fixed in its fit()).",
+  "tex": [
+   "4 chains of 10,000 post-warmup draws after 2,000 warmup draws, with target\\_accept = 0.9"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "logspline and kernel-density BFs differ by at most 0.01",
+  "paper": "0.01",
+  "recomputed": "largest difference 0.009 (easy H3: 0.449 vs 0.458)",
+  "verdict": "OK",
+  "comment": "Over the 35 Bayes factors of the 13 Experiment 1 fits in this run.",
+  "tex": [
+   "the two BFs differed by at most 0.01 for every reported BF"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "every fit met the preregistered criteria (R-hat <= 1.01, no divergences, E-BFMI > 0.3)",
+  "paper": "all accepted",
+  "recomputed": "13 fits accepted; largest R-hat 1.0009, 0 divergences, smallest E-BFMI 0.55",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "rank-normalised $\\hat{R} \\le 1.01$",
+   "E-BFMI $> 0.3$"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "H6: divergent transitions at the default settings",
+  "paper": "4",
+  "recomputed": "0 in this run; 4 in the original run",
+  "verdict": "OK~",
+  "comment": "Run-specific: whether a run has divergent transitions depends on its chains. The paper quotes the original run, in which the default settings gave 4 and the first preregistered remedy was applied. This run follows the same preregistered ladder of sampler settings.",
+  "tex": [
+   "The H6 model had 4 divergent transitions"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "H6 accepted after the first remedy (target_accept 0.95, 4,000 warmup)",
+  "paper": "first remedy",
+  "recomputed": "this run: accepted at ladder step 1 (target_accept 0.9, warmup 2,000); original run: accepted at step 2 (target_accept 0.95, warmup 4000)",
+  "verdict": "OK~",
+  "comment": "Run-specific: the paper quotes the original run. In this run the default settings already met the criteria.",
+  "tex": [
+   "(target\\_accept 0.95, 4,000 warmup draws)"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "H1-H4, Beta and difficulty fits passed at the default settings",
+  "paper": "default",
+  "recomputed": "12 of 12 fits accepted at the default settings",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "the original runs' record lists the same 13 fits",
+  "paper": "13",
+  "recomputed": "13 fits in the original record (supplementaries/experiment_1), 13 here",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "maximum R-hat across all fits",
+  "paper": "1.001",
+  "recomputed": "1.001 in this run; 1.001 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "the maximum $\\hat{R}$ was 1.001"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "minimum bulk ESS",
+  "paper": "6,539",
+  "recomputed": "8,999 in this run; 6,539 in the original run",
+  "verdict": "OK~",
+  "comment": "Run-specific (the H6 jury-SD parameters in both runs): the paper quotes the original run.",
+  "tex": [
+   "the minimum bulk ESS 6,539"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "minimum tail ESS",
+  "paper": "8,348",
+  "recomputed": "13,913 in this run; 8,348 in the original run",
+  "verdict": "OK~",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "the minimum tail ESS 8,348"
+  ]
+ },
+ {
+  "section": "App B: fitting and diagnostics",
+  "claim": "minimum per-chain E-BFMI",
+  "paper": "0.56",
+  "recomputed": "0.55 in this run; 0.56 in the original run",
+  "verdict": "OK~",
+  "comment": "Run-specific (the Beta model in both runs): the paper quotes the original run.",
+  "tex": [
+   "the minimum per-chain E-BFMI 0.56"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, control: observed",
+  "paper": "0.886",
+  "recomputed": "0.88636",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & 0.886* & [0.942, 1.170]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, control: PPI lower",
+  "paper": "0.942",
+  "recomputed": "0.9443 (range over runs 0.9425 to 0.9446)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Control & 0.886* & [0.942, 1.170]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, control: PPI upper",
+  "paper": "1.170",
+  "recomputed": "1.1702",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & 0.886* & [0.942, 1.170]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, control: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & 0.886* & [0.942, 1.170]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, exposure: observed",
+  "paper": "1.191",
+  "recomputed": "1.19074",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 1.191 & [1.076, 1.317]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, exposure: PPI lower",
+  "paper": "1.076",
+  "recomputed": "1.0770 (range over runs 1.0748 to 1.0770)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Exposure & 1.191 & [1.076, 1.317]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, exposure: PPI upper",
+  "paper": "1.317",
+  "recomputed": "1.3163 (range over runs 1.3140 to 1.3172)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Exposure & 1.191 & [1.076, 1.317]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, exposure: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 1.191 & [1.076, 1.317]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, discussion: observed",
+  "paper": "1.188",
+  "recomputed": "1.18785",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 1.188* & [0.957, 1.179]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, discussion: PPI lower",
+  "paper": "0.957",
+  "recomputed": "0.9563 (range over runs 0.9555 to 0.9586)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Discussion & 1.188* & [0.957, 1.179]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, discussion: PPI upper",
+  "paper": "1.179",
+  "recomputed": "1.1791",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 1.188* & [0.957, 1.179]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H1-H3: SD of T2 jury mean log-odds, discussion: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 1.188* & [0.957, 1.179]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, control: observed",
+  "paper": "0.592",
+  "recomputed": "0.59184",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .592 & [.500, .673]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, control: PPI lower",
+  "paper": "0.500",
+  "recomputed": "0.5000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .592 & [.500, .673]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, control: PPI upper",
+  "paper": "0.673",
+  "recomputed": "0.6735",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .592 & [.500, .673]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, control: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .592 & [.500, .673]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, exposure: observed",
+  "paper": "0.583",
+  "recomputed": "0.58333",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .583 & [.500, .667]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, exposure: PPI lower",
+  "paper": "0.500",
+  "recomputed": "0.5000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .583 & [.500, .667]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, exposure: PPI upper",
+  "paper": "0.667",
+  "recomputed": "0.6667",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .583 & [.500, .667]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, exposure: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .583 & [.500, .667]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, discussion: observed",
+  "paper": "0.563",
+  "recomputed": "0.56311",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .563 & [.485, .650]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, discussion: PPI lower",
+  "paper": "0.485",
+  "recomputed": "0.4854",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .563 & [.485, .650]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, discussion: PPI upper",
+  "paper": "0.650",
+  "recomputed": "0.6505",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .563 & [.485, .650]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H4: share of correct T2 majorities, discussion: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .563 & [.485, .650]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, control: observed",
+  "paper": "0.235",
+  "recomputed": "0.23469",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .235 & [.204, .347]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, control: PPI lower",
+  "paper": "0.204",
+  "recomputed": "0.2041",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .235 & [.204, .347]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, control: PPI upper",
+  "paper": "0.347",
+  "recomputed": "0.3469",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .235 & [.204, .347]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, control: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & .235 & [.204, .347]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, exposure: observed",
+  "paper": "0.458",
+  "recomputed": "0.45833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .458* & [.281, .448]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, exposure: PPI lower",
+  "paper": "0.281",
+  "recomputed": "0.2812",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .458* & [.281, .448]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, exposure: PPI upper",
+  "paper": "0.448",
+  "recomputed": "0.4479",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .458* & [.281, .448]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, exposure: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .458* & [.281, .448]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, discussion: observed",
+  "paper": "0.447",
+  "recomputed": "0.44660",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .447* & [.262, .427]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, discussion: PPI lower",
+  "paper": "0.262",
+  "recomputed": "0.2621",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .447* & [.262, .427]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, discussion: PPI upper",
+  "paper": "0.427",
+  "recomputed": "0.4272",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .447* & [.262, .427]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "H6: share of unanimous juries at T2, discussion: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .447* & [.262, .427]"
+  ]
+ },
+ {
+  "section": "App B: posterior predictive checks",
+  "claim": "checks that failed, of nine",
+  "paper": "3",
+  "recomputed": "4",
+  "verdict": "DIFFERS",
+  "comment": "The text says 'Three of the nine checks failed'. Four observed values fall outside their interval, the four starred in the table (0.886*, 1.188*, .458*, .447*): control and discussion for H1-H3, exposure and discussion for H6.",
+  "tex": [
+   "Three of the nine checks failed"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "contrast prior N(0, 0.2): H1 BF+0",
+  "paper": "0.33",
+  "recomputed": "0.323",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "normal(0, 0.2) gave H1-H3 BF$_{+0}$ = 0.33, 0.22 and 0.59"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "contrast prior N(0, 0.2): H2 BF+0",
+  "paper": "0.22",
+  "recomputed": "0.221",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "normal(0, 0.2) gave H1-H3 BF$_{+0}$ = 0.33, 0.22 and 0.59"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "contrast prior N(0, 0.2): H3 BF+0",
+  "paper": "0.59",
+  "recomputed": "0.590",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "normal(0, 0.2) gave H1-H3 BF$_{+0}$ = 0.33, 0.22 and 0.59"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "contrast prior N(0, 0.8): H1 BF+0",
+  "paper": "0.09",
+  "recomputed": "0.085",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "normal(0, 0.8) gave 0.09, 0.06 and 0.16"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "contrast prior N(0, 0.8): H2 BF+0",
+  "paper": "0.06",
+  "recomputed": "0.057",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "normal(0, 0.8) gave 0.09, 0.06 and 0.16"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "contrast prior N(0, 0.8): H3 BF+0",
+  "paper": "0.16",
+  "recomputed": "0.172",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "normal(0, 0.8) gave 0.09, 0.06 and 0.16"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "five seeds: H1 BF+0, smallest",
+  "paper": "0.17",
+  "recomputed": "0.170",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "BF$_{+0}$ was 0.17 every time for H1"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "five seeds: H1 BF+0, largest",
+  "paper": "0.17",
+  "recomputed": "0.171",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "BF$_{+0}$ was 0.17 every time for H1"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "five seeds: H2 BF+0, smallest",
+  "paper": "0.11",
+  "recomputed": "0.114",
+  "verdict": "OK",
+  "comment": "Here 0.114 to 0.117; the original runs' five fits gave 0.113 to 0.115.",
+  "tex": [
+   "ranged from 0.11 to 0.12 for H2"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "five seeds: H2 BF+0, largest",
+  "paper": "0.12",
+  "recomputed": "0.117",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "ranged from 0.11 to 0.12 for H2"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "five seeds: H3 BF+0, smallest",
+  "paper": "0.31",
+  "recomputed": "0.314",
+  "verdict": "OK",
+  "comment": "Here 0.314 to 0.318; the original runs' five fits gave 0.312 to 0.316.",
+  "tex": [
+   "from 0.31 to 0.32 for H3"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "five seeds: H3 BF+0, largest",
+  "paper": "0.32",
+  "recomputed": "0.318",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "from 0.31 to 0.32 for H3"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: jurors",
+  "paper": "891",
+  "recomputed": "891",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "891 jurors, 38 of whom were at a slider bound"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: jurors at a slider bound (1% or 99%) at T2",
+  "paper": "38",
+  "recomputed": "38",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "891 jurors, 38 of whom were at a slider bound"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: H1 contrast",
+  "paper": "-0.02",
+  "recomputed": "-0.019",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "contrasts of -0.02, -0.03 and +0.02"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: H1 BF+0",
+  "paper": "0.14",
+  "recomputed": "0.140",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "with BF$_{+0}$ = 0.14, 0.12 and 0.21"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: H2 contrast",
+  "paper": "-0.03",
+  "recomputed": "-0.035",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "contrasts of -0.02, -0.03 and +0.02"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: H2 BF+0",
+  "paper": "0.12",
+  "recomputed": "0.117",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "with BF$_{+0}$ = 0.14, 0.12 and 0.21"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: H3 contrast",
+  "paper": "+0.02",
+  "recomputed": "0.016",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "contrasts of -0.02, -0.03 and +0.02"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Beta model: H3 BF+0",
+  "paper": "0.21",
+  "recomputed": "0.213",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "with BF$_{+0}$ = 0.14, 0.12 and 0.21"
+  ]
+ },
+ {
+  "section": "App B: sensitivity analyses",
+  "claim": "Figure fig-t2-vs-t1 ('no noteworthy patterns')",
+  "paper": "",
+  "recomputed": "drawn by fig_t2_vs_t1.py",
+  "verdict": "NOTE",
+  "comment": "A scatter of the 297 juries' T2 against T1 mean log-odds (raw and ranks); there is no number to compare.",
+  "tex": []
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "juries on easy transcripts",
+  "paper": "150",
+  "recomputed": "150",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "tiers 1-2; 150 juries",
+   "Easy (150 juries)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "juries on hard transcripts",
+  "paper": "147",
+  "recomputed": "147",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "tiers 3--4; 147 juries",
+   "Hard (147 juries)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, easy: estimate",
+  "paper": "+0.04",
+  "recomputed": "0.042",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, easy: HDI lower",
+  "paper": "-0.17",
+  "recomputed": "-0.174",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, easy: HDI upper",
+  "paper": "+0.26",
+  "recomputed": "0.261",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, easy: BF+0",
+  "paper": "0.39",
+  "recomputed": "0.387",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard: estimate",
+  "paper": "-0.06",
+  "recomputed": "-0.059",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard: HDI lower",
+  "paper": "-0.24",
+  "recomputed": "-0.241",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard: HDI upper",
+  "paper": "+0.12",
+  "recomputed": "0.121",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard: BF+0",
+  "paper": "0.15",
+  "recomputed": "0.147",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard minus easy: estimate",
+  "paper": "-0.10",
+  "recomputed": "-0.102",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard minus easy: HDI lower",
+  "paper": "-0.40",
+  "recomputed": "-0.399",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H1, hard minus easy: HDI upper",
+  "paper": "+0.20",
+  "recomputed": "0.196",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H1 Disc.\\ $>$ Ctrl & $+0.04$ [$-0.17$, $+0.26$] & 0.39 & $-0.06$ [$-0.24$, $+0.12$] & 0.15 & $-0.10$ [$-0.40$, $+0.20$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, easy: estimate",
+  "paper": "-0.02",
+  "recomputed": "-0.015",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, easy: HDI lower",
+  "paper": "-0.23",
+  "recomputed": "-0.230",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, easy: HDI upper",
+  "paper": "+0.21",
+  "recomputed": "0.207",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, easy: BF+0",
+  "paper": "0.25",
+  "recomputed": "0.253",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard: estimate",
+  "paper": "-0.08",
+  "recomputed": "-0.080",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard: HDI lower",
+  "paper": "-0.26",
+  "recomputed": "-0.265",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard: HDI upper",
+  "paper": "+0.10",
+  "recomputed": "0.102",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard: BF+0",
+  "paper": "0.13",
+  "recomputed": "0.131",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard minus easy: estimate",
+  "paper": "-0.07",
+  "recomputed": "-0.065",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard minus easy: HDI lower",
+  "paper": "-0.37",
+  "recomputed": "-0.365",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H2, hard minus easy: HDI upper",
+  "paper": "+0.24",
+  "recomputed": "0.238",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H2 Disc.\\ $>$ Exp. & $-0.02$ [$-0.23$, $+0.21$] & 0.25 & $-0.08$ [$-0.26$, $+0.10$] & 0.13 & $-0.07$ [$-0.37$, $+0.24$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, easy: estimate",
+  "paper": "+0.06",
+  "recomputed": "0.057",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, easy: HDI lower",
+  "paper": "-0.16",
+  "recomputed": "-0.163",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, easy: HDI upper",
+  "paper": "+0.28",
+  "recomputed": "0.284",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, easy: BF+0",
+  "paper": "0.45",
+  "recomputed": "0.449",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard: estimate",
+  "paper": "+0.02",
+  "recomputed": "0.020",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard: HDI lower",
+  "paper": "-0.17",
+  "recomputed": "-0.165",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard: HDI upper",
+  "paper": "+0.20",
+  "recomputed": "0.204",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard: BF+0",
+  "paper": "0.28",
+  "recomputed": "0.280",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard minus easy: estimate",
+  "paper": "-0.04",
+  "recomputed": "-0.037",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard minus easy: HDI lower",
+  "paper": "-0.34",
+  "recomputed": "-0.336",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H3, hard minus easy: HDI upper",
+  "paper": "+0.27",
+  "recomputed": "0.270",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "H3 Exp.\\ $>$ Ctrl & $+0.06$ [$-0.16$, $+0.28$] & 0.45 & $+0.02$ [$-0.17$, $+0.20$] & 0.28 & $-0.04$ [$-0.34$, $+0.27$]"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "'No contrast differed reliably between easy and hard transcripts'",
+  "paper": "none",
+  "recomputed": "all three hard-minus-easy 95% HDIs include 0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, discussion: juries that improved",
+  "paper": "2",
+  "recomputed": "2",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "2 of 5 discordant discussion juries improved (BF$_{+0}$ = 0.37, BF$_{-0}$ = 0.70)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, discussion: discordant juries",
+  "paper": "5",
+  "recomputed": "5",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "2 of 5 discordant discussion juries improved (BF$_{+0}$ = 0.37, BF$_{-0}$ = 0.70)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, discussion: bf_plus",
+  "paper": "0.37",
+  "recomputed": "0.3667",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "2 of 5 discordant discussion juries improved (BF$_{+0}$ = 0.37, BF$_{-0}$ = 0.70)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, discussion: bf_minus",
+  "paper": "0.70",
+  "recomputed": "0.7000",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "2 of 5 discordant discussion juries improved (BF$_{+0}$ = 0.37, BF$_{-0}$ = 0.70)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, control: juries that improved",
+  "paper": "8",
+  "recomputed": "8",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "8 of 11 discordant control juries (BF$_{01}$ = 0.97)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, control: discordant juries",
+  "paper": "11",
+  "recomputed": "11",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "8 of 11 discordant control juries (BF$_{01}$ = 0.97)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, easy, control: bf01",
+  "paper": "0.97",
+  "recomputed": "0.9668",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "8 of 11 discordant control juries (BF$_{01}$ = 0.97)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, discussion: juries that improved",
+  "paper": "2",
+  "recomputed": "2",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "2 of 4 discordant discussion juries improved (BF$_{+0}$ = BF$_{-0}$ = 0.53)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, discussion: discordant juries",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "2 of 4 discordant discussion juries improved (BF$_{+0}$ = BF$_{-0}$ = 0.53)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, discussion: bf_plus",
+  "paper": "0.53",
+  "recomputed": "0.5333",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "2 of 4 discordant discussion juries improved (BF$_{+0}$ = BF$_{-0}$ = 0.53)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, discussion: bf_minus",
+  "paper": "0.53",
+  "recomputed": "0.5333",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "2 of 4 discordant discussion juries improved (BF$_{+0}$ = BF$_{-0}$ = 0.53)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, control: juries that improved",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "4 of 8 discordant control juries (BF$_{01}$ = 2.46)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, control: discordant juries",
+  "paper": "8",
+  "recomputed": "8",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "4 of 8 discordant control juries (BF$_{01}$ = 2.46)"
+  ]
+ },
+ {
+  "section": "App B: difficulty",
+  "claim": "H5, hard, control: bf01",
+  "paper": "2.46",
+  "recomputed": "2.4609",
+  "verdict": "OK",
+  "comment": "Closed form (binomial).",
+  "tex": [
+   "4 of 8 discordant control juries (BF$_{01}$ = 2.46)"
+  ]
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates: n",
+  "paper": "98",
+  "recomputed": "98",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, individual: plotted value",
+  "paper": "0.568",
+  "recomputed": "0.56803",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, individual: CI lower",
+  "paper": "0.524",
+  "recomputed": "0.5204 (range over runs 0.5204 to 0.5238)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, individual: CI upper",
+  "paper": "0.616",
+  "recomputed": "0.6156",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, majority: plotted value",
+  "paper": "0.592",
+  "recomputed": "0.59184",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, majority: CI lower",
+  "paper": "0.510",
+  "recomputed": "0.5102",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, majority: CI upper",
+  "paper": "0.673",
+  "recomputed": "0.6735",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, mean_rule: plotted value",
+  "paper": "0.612",
+  "recomputed": "0.61224",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, mean_rule: CI lower",
+  "paper": "0.531",
+  "recomputed": "0.5306",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, All debates, mean_rule: CI upper",
+  "paper": "0.694",
+  "recomputed": "0.6939",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only: n",
+  "paper": "49",
+  "recomputed": "49",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, individual: plotted value",
+  "paper": "0.646",
+  "recomputed": "0.64626",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, individual: CI lower",
+  "paper": "0.585",
+  "recomputed": "0.5850",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, individual: CI upper",
+  "paper": "0.701",
+  "recomputed": "0.7007",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, majority: plotted value",
+  "paper": "0.796",
+  "recomputed": "0.79592",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, majority: CI lower",
+  "paper": "0.694",
+  "recomputed": "0.6939",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, majority: CI upper",
+  "paper": "0.898",
+  "recomputed": "0.8980",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, mean_rule: plotted value",
+  "paper": "0.755",
+  "recomputed": "0.75510",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, mean_rule: CI lower",
+  "paper": "0.633",
+  "recomputed": "0.6327",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Easy only, mean_rule: CI upper",
+  "paper": "0.857",
+  "recomputed": "0.8571",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only: n",
+  "paper": "49",
+  "recomputed": "49",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, individual: plotted value",
+  "paper": "0.490",
+  "recomputed": "0.48980",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, individual: CI lower",
+  "paper": "0.422",
+  "recomputed": "0.4218",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, individual: CI upper",
+  "paper": "0.565",
+  "recomputed": "0.5646",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, majority: plotted value",
+  "paper": "0.388",
+  "recomputed": "0.38776",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, majority: CI lower",
+  "paper": "0.265",
+  "recomputed": "0.2653",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, majority: CI upper",
+  "paper": "0.510",
+  "recomputed": "0.5102",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, mean_rule: plotted value",
+  "paper": "0.469",
+  "recomputed": "0.46939",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, mean_rule: CI lower",
+  "paper": "0.347",
+  "recomputed": "0.3673 (range over runs 0.3469 to 0.3673)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Control, Hard only, mean_rule: CI upper",
+  "paper": "0.592",
+  "recomputed": "0.5714 (range over runs 0.5714 to 0.5918)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates: n",
+  "paper": "96",
+  "recomputed": "96",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, individual: plotted value",
+  "paper": "0.576",
+  "recomputed": "0.57639",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, individual: CI lower",
+  "paper": "0.510",
+  "recomputed": "0.5104",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, individual: CI upper",
+  "paper": "0.642",
+  "recomputed": "0.6424",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, majority: plotted value",
+  "paper": "0.583",
+  "recomputed": "0.58333",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, majority: CI lower",
+  "paper": "0.490",
+  "recomputed": "0.4896",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, majority: CI upper",
+  "paper": "0.677",
+  "recomputed": "0.6771",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, mean_rule: plotted value",
+  "paper": "0.635",
+  "recomputed": "0.63542",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, mean_rule: CI lower",
+  "paper": "0.542",
+  "recomputed": "0.5417",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, All debates, mean_rule: CI upper",
+  "paper": "0.729",
+  "recomputed": "0.7188 (range over runs 0.7188 to 0.7292)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only: n",
+  "paper": "48",
+  "recomputed": "48",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, individual: plotted value",
+  "paper": "0.625",
+  "recomputed": "0.62500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, individual: CI lower",
+  "paper": "0.535",
+  "recomputed": "0.5347",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, individual: CI upper",
+  "paper": "0.715",
+  "recomputed": "0.7153",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, majority: plotted value",
+  "paper": "0.646",
+  "recomputed": "0.64583",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, majority: CI lower",
+  "paper": "0.521",
+  "recomputed": "0.5208",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, majority: CI upper",
+  "paper": "0.771",
+  "recomputed": "0.7708",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, mean_rule: plotted value",
+  "paper": "0.729",
+  "recomputed": "0.72917",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, mean_rule: CI lower",
+  "paper": "0.604",
+  "recomputed": "0.6042",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Easy only, mean_rule: CI upper",
+  "paper": "0.854",
+  "recomputed": "0.8333 (range over runs 0.8333 to 0.8542)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only: n",
+  "paper": "48",
+  "recomputed": "48",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, individual: plotted value",
+  "paper": "0.528",
+  "recomputed": "0.52778",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, individual: CI lower",
+  "paper": "0.431",
+  "recomputed": "0.4375 (range over runs 0.4306 to 0.4375)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, individual: CI upper",
+  "paper": "0.618",
+  "recomputed": "0.6181",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, majority: plotted value",
+  "paper": "0.521",
+  "recomputed": "0.52083",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, majority: CI lower",
+  "paper": "0.396",
+  "recomputed": "0.3958",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, majority: CI upper",
+  "paper": "0.646",
+  "recomputed": "0.6458",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, mean_rule: plotted value",
+  "paper": "0.542",
+  "recomputed": "0.54167",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, mean_rule: CI lower",
+  "paper": "0.417",
+  "recomputed": "0.4167",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Exposure, Hard only, mean_rule: CI upper",
+  "paper": "0.667",
+  "recomputed": "0.6667",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates: n",
+  "paper": "103",
+  "recomputed": "103",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, individual: plotted value",
+  "paper": "0.534",
+  "recomputed": "0.53398",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, individual: CI lower",
+  "paper": "0.469",
+  "recomputed": "0.4693",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, individual: CI upper",
+  "paper": "0.599",
+  "recomputed": "0.5987",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, majority: plotted value",
+  "paper": "0.563",
+  "recomputed": "0.56311",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, majority: CI lower",
+  "paper": "0.476",
+  "recomputed": "0.4757",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, majority: CI upper",
+  "paper": "0.650",
+  "recomputed": "0.6505",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, mean_rule: plotted value",
+  "paper": "0.534",
+  "recomputed": "0.53398",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, mean_rule: CI lower",
+  "paper": "0.437",
+  "recomputed": "0.4466 (range over runs 0.4369 to 0.4466)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, All debates, mean_rule: CI upper",
+  "paper": "0.631",
+  "recomputed": "0.6214 (range over runs 0.6214 to 0.6311)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only: n",
+  "paper": "53",
+  "recomputed": "53",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, individual: plotted value",
+  "paper": "0.616",
+  "recomputed": "0.61635",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, individual: CI lower",
+  "paper": "0.528",
+  "recomputed": "0.5283",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, individual: CI upper",
+  "paper": "0.704",
+  "recomputed": "0.7044",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, majority: plotted value",
+  "paper": "0.642",
+  "recomputed": "0.64151",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, majority: CI lower",
+  "paper": "0.509",
+  "recomputed": "0.5283 (range over runs 0.5094 to 0.5283)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, majority: CI upper",
+  "paper": "0.755",
+  "recomputed": "0.7547",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, mean_rule: plotted value",
+  "paper": "0.623",
+  "recomputed": "0.62264",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, mean_rule: CI lower",
+  "paper": "0.491",
+  "recomputed": "0.4906",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Easy only, mean_rule: CI upper",
+  "paper": "0.755",
+  "recomputed": "0.7547",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only: n",
+  "paper": "50",
+  "recomputed": "50",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, individual: plotted value",
+  "paper": "0.447",
+  "recomputed": "0.44667",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, individual: CI lower",
+  "paper": "0.353",
+  "recomputed": "0.3533",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, individual: CI upper",
+  "paper": "0.540",
+  "recomputed": "0.5400",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, majority: plotted value",
+  "paper": "0.480",
+  "recomputed": "0.48000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, majority: CI lower",
+  "paper": "0.340",
+  "recomputed": "0.3400",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, majority: CI upper",
+  "paper": "0.620",
+  "recomputed": "0.6200",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, mean_rule: plotted value",
+  "paper": "0.440",
+  "recomputed": "0.44000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, mean_rule: CI lower",
+  "paper": "0.300",
+  "recomputed": "0.3000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Discussion, Hard only, mean_rule: CI upper",
+  "paper": "0.580",
+  "recomputed": "0.5800",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates: n",
+  "paper": "644",
+  "recomputed": "644",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, individual: plotted value",
+  "paper": "0.561",
+  "recomputed": "0.56145",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, individual: CI lower",
+  "paper": "0.527",
+  "recomputed": "0.5276 (range over runs 0.5259 to 0.5276)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, individual: CI upper",
+  "paper": "0.596",
+  "recomputed": "0.5957",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, majority: plotted value",
+  "paper": "0.579",
+  "recomputed": "0.57881",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, majority: CI lower",
+  "paper": "0.531",
+  "recomputed": "0.5306",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, majority: CI upper",
+  "paper": "0.624",
+  "recomputed": "0.6237",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, mean_rule: plotted value",
+  "paper": "0.602",
+  "recomputed": "0.60210",
+  "verdict": "OK",
+  "comment": "As the figure script computes it. With exact ties handled exactly (a triad whose log-odds sum to zero is not above zero) it is 0.600: a floating-point effect of 0.002, too small to see in the figure.",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, mean_rule: CI lower",
+  "paper": "0.555",
+  "recomputed": "0.5538 (range over runs 0.5535 to 0.5551)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), All debates, mean_rule: CI upper",
+  "paper": "0.645",
+  "recomputed": "0.6444 (range over runs 0.6433 to 0.6453)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only: n",
+  "paper": "327",
+  "recomputed": "327",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, individual: plotted value",
+  "paper": "0.673",
+  "recomputed": "0.67252",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, individual: CI lower",
+  "paper": "0.625",
+  "recomputed": "0.6259 (range over runs 0.6240 to 0.6259)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, individual: CI upper",
+  "paper": "0.719",
+  "recomputed": "0.7199 (range over runs 0.7182 to 0.7199)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, majority: plotted value",
+  "paper": "0.731",
+  "recomputed": "0.73084",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, majority: CI lower",
+  "paper": "0.663",
+  "recomputed": "0.6626",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, majority: CI upper",
+  "paper": "0.785",
+  "recomputed": "0.7856 (range over runs 0.7832 to 0.7861)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, mean_rule: plotted value",
+  "paper": "0.775",
+  "recomputed": "0.77487",
+  "verdict": "OK",
+  "comment": "As the figure script computes it. With exact ties handled exactly (a triad whose log-odds sum to zero is not above zero) it is 0.773: a floating-point effect of 0.002, too small to see in the figure.",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, mean_rule: CI lower",
+  "paper": "0.712",
+  "recomputed": "0.7118",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Easy only, mean_rule: CI upper",
+  "paper": "0.824",
+  "recomputed": "0.8257 (range over runs 0.8232 to 0.8257)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only: n",
+  "paper": "317",
+  "recomputed": "317",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, individual: plotted value",
+  "paper": "0.450",
+  "recomputed": "0.45038",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, individual: CI lower",
+  "paper": "0.401",
+  "recomputed": "0.4007",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, individual: CI upper",
+  "paper": "0.500",
+  "recomputed": "0.5005 (range over runs 0.5002 to 0.5026)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, majority: plotted value",
+  "paper": "0.427",
+  "recomputed": "0.42678",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, majority: CI lower",
+  "paper": "0.359",
+  "recomputed": "0.3596 (range over runs 0.3583 to 0.3598)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, majority: CI upper",
+  "paper": "0.499",
+  "recomputed": "0.4998 (range over runs 0.4996 to 0.5032)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, mean_rule: plotted value",
+  "paper": "0.429",
+  "recomputed": "0.42933",
+  "verdict": "OK",
+  "comment": "As the figure script computes it. With exact ties handled exactly (a triad whose log-odds sum to zero is not above zero) it is 0.427: a floating-point effect of 0.002, too small to see in the figure.",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, mean_rule: CI lower",
+  "paper": "0.360",
+  "recomputed": "0.3597",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "Triads, Recchia et al. (2026), Hard only, mean_rule: CI upper",
+  "paper": "0.500",
+  "recomputed": "0.5004",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "rows read from results/fig_agg_numbers.md",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "caption: easy and hard subsets, transcripts each",
+  "paper": "6",
+  "recomputed": "6",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(6 transcripts each)"
+  ]
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "caption: all transcripts",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "for all 12 transcripts together",
+   "independent judges of the same 12 transcripts"
+  ]
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "'Neither rule was consistently better'",
+  "paper": "neither",
+  "recomputed": "mean-log-odds rule minus majority: -4.1 to +8.3 points over the nine condition x subset cells",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App B: Figure fig-agg",
+  "claim": "'the juries performed about as well as the resampled triads'",
+  "paper": "",
+  "recomputed": "jury majority 57.9% vs triads 57.9%",
+  "verdict": "NOTE",
+  "comment": "All 12 transcripts, T2. A judgement rather than a number; the two values are the 57.9% and 57.9% of the main text.",
+  "tex": []
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: participants",
+  "paper": "976",
+  "recomputed": "976",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: majority, share of 12 transcripts",
+  "paper": "0.58",
+  "recomputed": "0.5833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: majority, CI lower",
+  "paper": "0.42",
+  "recomputed": "0.417",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: majority, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: mean_rule, share of 12 transcripts",
+  "paper": "0.83",
+  "recomputed": "0.8333",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: mean_rule, CI lower",
+  "paper": "0.50",
+  "recomputed": "0.500",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: mean_rule, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: sp, share of 12 transcripts",
+  "paper": "0.58",
+  "recomputed": "0.5833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: sp, CI lower",
+  "paper": "0.42",
+  "recomputed": "0.417",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: sp, CI upper",
+  "paper": "0.75",
+  "recomputed": "0.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: transcripts SP right, majority wrong",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T1, all participants: transcripts majority right, SP wrong",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T1, all participants & 976 & .58 [.42, .83] & .83 [.50, .83] & .58 [.42, .75] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: participants",
+  "paper": "316",
+  "recomputed": "316",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: majority, share of 12 transcripts",
+  "paper": "0.75",
+  "recomputed": "0.7500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: majority, CI lower",
+  "paper": "0.46",
+  "recomputed": "0.458",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: majority, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: mean_rule, share of 12 transcripts",
+  "paper": "0.75",
+  "recomputed": "0.7500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: mean_rule, CI lower",
+  "paper": "0.42",
+  "recomputed": "0.417",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: mean_rule, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: sp, share of 12 transcripts",
+  "paper": "0.83",
+  "recomputed": "0.8333",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: sp, CI lower",
+  "paper": "0.42",
+  "recomputed": "0.417",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: sp, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: transcripts SP right, majority wrong",
+  "paper": "1",
+  "recomputed": "1",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, control: transcripts majority right, SP wrong",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, control & 316 & .75 [.46, .83] & .75 [.42, .83] & .83 [.42, .83] & 1 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: participants",
+  "paper": "323",
+  "recomputed": "323",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: majority, share of 12 transcripts",
+  "paper": "0.75",
+  "recomputed": "0.7500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: majority, CI lower",
+  "paper": "0.50",
+  "recomputed": "0.500",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: majority, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: mean_rule, share of 12 transcripts",
+  "paper": "0.67",
+  "recomputed": "0.6667",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: mean_rule, CI lower",
+  "paper": "0.42",
+  "recomputed": "0.417",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: mean_rule, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: sp, share of 12 transcripts",
+  "paper": "0.75",
+  "recomputed": "0.7500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: sp, CI lower",
+  "paper": "0.50",
+  "recomputed": "0.500",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: sp, CI upper",
+  "paper": "0.83",
+  "recomputed": "0.917 (range over runs 0.833 to 0.917)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: transcripts SP right, majority wrong",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, exposure: transcripts majority right, SP wrong",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, exposure & 323 & .75 [.50, .83] & .67 [.42, .83] & .75 [.50, .83] & 0 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: participants",
+  "paper": "323",
+  "recomputed": "323",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: majority, share of 12 transcripts",
+  "paper": "0.42",
+  "recomputed": "0.4167",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: majority, CI lower",
+  "paper": "0.33",
+  "recomputed": "0.333",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: majority, CI upper",
+  "paper": "0.75",
+  "recomputed": "0.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: mean_rule, share of 12 transcripts",
+  "paper": "0.58",
+  "recomputed": "0.5833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: mean_rule, CI lower",
+  "paper": "0.42",
+  "recomputed": "0.417",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: mean_rule, CI upper",
+  "paper": "0.75",
+  "recomputed": "0.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: sp, share of 12 transcripts",
+  "paper": "0.58",
+  "recomputed": "0.5833",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: sp, CI lower",
+  "paper": "0.33",
+  "recomputed": "0.333",
+  "verdict": "OK",
+  "comment": "The statistic moves in steps of 1/12 (1/24 with a tie), so a bound can jump a step between random streams.",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: sp, CI upper",
+  "paper": "0.75",
+  "recomputed": "0.750",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: transcripts SP right, majority wrong",
+  "paper": "2",
+  "recomputed": "2",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "T2, discussion: transcripts majority right, SP wrong",
+  "paper": "0",
+  "recomputed": "0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "T2, discussion & 323 & .42 [.33, .75] & .58 [.42, .75] & .58 [.33, .75] & 2 & 0"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP right where the majority was wrong on three transcripts (one control, two discussion, all at T2), never the reverse",
+  "paper": "3 (1 + 2); 0",
+  "recomputed": "3 in all: control 1, discussion 2; reverse 0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "on three transcripts (one in control and two in discussion, all at time~2), and never the reverse"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "caption: transcripts",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Share of the 12 transcripts",
+   "with only 12 transcripts",
+   "share of the 12 transcripts"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "caption: bootstrap resamples",
+  "paper": "10,000",
+  "recomputed": "10,000",
+  "verdict": "OK",
+  "comment": "N_BOOT in 09_appendix_abc.py; participants resampled within transcript.",
+  "tex": [
+   "(10,000 resamples of participants within transcript)"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "caption: tied pooled majority on two control transcripts at T2, scored 0.5",
+  "paper": "two; 0.5",
+  "recomputed": "ties: T1/all 0, T2/control 2, T2/exposure 0, T2/discussion 0",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(two control transcripts at T2) scores 0.5"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "juries where SP and the jury majority disagree, T1",
+  "paper": "11",
+  "recomputed": "11",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "11 of 297 juries at time~1 and 25 at time~2"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "juries",
+  "paper": "297",
+  "recomputed": "297",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "11 of 297 juries at time~1 and 25 at time~2"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "juries where SP and the jury majority disagree, T2",
+  "paper": "25",
+  "recomputed": "25",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "11 of 297 juries at time~1 and 25 at time~2"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP minus jury majority where the pooled majority was wrong, T1: smallest",
+  "paper": "-0.02",
+  "recomputed": "-0.0222",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "$-0.02$ to $+0.03$ at time~1"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP minus jury majority where the pooled majority was wrong, T1: largest",
+  "paper": "+0.03",
+  "recomputed": "0.0250",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "$-0.02$ to $+0.03$ at time~1"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP minus jury majority where the pooled majority was wrong, T2: smallest",
+  "paper": "+0.02",
+  "recomputed": "0.0175",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "$+0.02$ to $+0.06$ at time~2"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP minus jury majority where the pooled majority was wrong, T2: largest",
+  "paper": "+0.06",
+  "recomputed": "0.0625",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "$+0.02$ to $+0.06$ at time~2"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP minus jury majority where the pooled majority was right: smallest",
+  "paper": "-0.05",
+  "recomputed": "-0.0455",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "($-0.05$ to $+0.03$)"
+  ]
+ },
+ {
+  "section": "App B: surprisingly popular",
+  "claim": "SP minus jury majority where the pooled majority was right: largest",
+  "paper": "+0.03",
+  "recomputed": "0.0278",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "($-0.05$ to $+0.03$)"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "AI-use juries",
+  "paper": "5",
+  "recomputed": "5",
+  "verdict": "OK",
+  "comment": "Written as 'Five juries'.",
+  "tex": [
+   "Five juries contained a participant who had failed the AI use screening"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "juries with the AI-use juries kept",
+  "paper": "302",
+  "recomputed": "302",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Including them anyway (302 juries)"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "AI-use juries kept: H1 BF+0",
+  "paper": "0.23",
+  "recomputed": "0.224",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "gave H1-H3 BF$_{+0}$ = 0.23, 0.14 and 0.34"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "AI-use juries kept: H2 BF+0",
+  "paper": "0.14",
+  "recomputed": "0.134",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "gave H1-H3 BF$_{+0}$ = 0.23, 0.14 and 0.34"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "AI-use juries kept: H3 BF+0",
+  "paper": "0.34",
+  "recomputed": "0.344",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "gave H1-H3 BF$_{+0}$ = 0.23, 0.14 and 0.34"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "H6: juries dropped because a member left or never started",
+  "paper": "28",
+  "recomputed": "28",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "This dropped 28 juries, leaving 901 jurors"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "H6: jurors",
+  "paper": "901",
+  "recomputed": "901",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "This dropped 28 juries, leaving 901 jurors"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "H6: BF+0",
+  "paper": "0.16",
+  "recomputed": "0.161",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "leaving 901 jurors, and gave BF$_{+0}$ = 0.16"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "H6 keeping every jury: BF+0",
+  "paper": "0.15",
+  "recomputed": "0.152",
+  "verdict": "OK",
+  "comment": "956 jurors.",
+  "tex": [
+   "0.15 when keeping every jury"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "juries in which a member left during Part 1",
+  "paper": "13",
+  "recomputed": "13",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "0.14 when dropping only the 13 juries in which a member left during Part 1"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "H6 dropping those 13 juries: BF+0",
+  "paper": "0.14",
+  "recomputed": "0.143",
+  "verdict": "OK",
+  "comment": "931 jurors.",
+  "tex": [
+   "0.14 when dropping only the 13 juries in which a member left during Part 1"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "juries with a missing member or credence",
+  "paper": "33",
+  "recomputed": "33",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "0.15 when dropping all 33 juries with a missing member or credence"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "H6 dropping those 33 juries: BF+0",
+  "paper": "0.15",
+  "recomputed": "0.150",
+  "verdict": "OK",
+  "comment": "891 jurors.",
+  "tex": [
+   "0.15 when dropping all 33 juries with a missing member or credence"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "SP: participants who skipped the T1 peer-agreement question",
+  "paper": "29",
+  "recomputed": "29",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "29 of 976 participants skipped it"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "SP: participants pooled at T1",
+  "paper": "976",
+  "recomputed": "976",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "29 of 976 participants skipped it"
+  ]
+ },
+ {
+  "section": "App B: exclusion rule ambiguities",
+  "claim": "transcripts whose pooled T1 majority verdict changes when the 29 are dropped",
+  "paper": "1",
+  "recomputed": "1",
+  "verdict": "OK",
+  "comment": "Written as 'only one'. Transcript 23.",
+  "tex": [
+   "dropping the 29 entirely changed only one transcript's majority verdict"
+  ]
+ },
+ {
+  "section": "App C: design details",
+  "claim": "hours of recruitment when the stopping rule was met",
+  "paper": "20.9",
+  "recomputed": "not computed here",
+  "verdict": "NOTE",
+  "comment": "Counted from Prolific's submission start times (hours during which the study was open), which are not in the public data. From the public data: the stopping rule was met when the jury formed at 2026-11-13 19:21 UTC completed the last transcript/condition pair, 31.9 clock hours after the first jury formed (the study was closed for part of that time).",
+  "tex": [
+   "after 20.9 hours of recruitment"
+  ]
+ },
+ {
+  "section": "App C: design details",
+  "claim": "the 40-hour fallback was not required",
+  "paper": "40",
+  "recomputed": "31.9 clock hours from the first jury to the stopping rule, under 40",
+  "verdict": "OK",
+  "comment": "40 hours of open recruitment is the preregistered threshold; clock time is an upper bound on open time.",
+  "tex": [
+   "(reopening the study to earlier participants after 40 hours)"
+  ]
+ },
+ {
+  "section": "App C: design details",
+  "claim": "live Pangram screens that returned no verdict",
+  "paper": "6",
+  "recomputed": "6",
+  "verdict": "OK",
+  "comment": "Written as 'six'. 4 of the six participants were placed in a jury; all 4 re-scored as AI.",
+  "tex": [
+   "In the six cases where the live Pangram screen returned no verdict"
+  ]
+ },
+ {
+  "section": "App C: design details",
+  "claim": "juries excluded for AI use, each with a re-scored member",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "Written as 'four'.",
+  "tex": [
+   "The four juries excluded for AI use"
+  ]
+ },
+ {
+  "section": "App C: design details",
+  "claim": "AI-use juries kept (311 juries): H1 BF+0",
+  "paper": "2.0",
+  "recomputed": "2.02",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "BF$_{+0}$s of 2.0 (H1) and 1.4 (H2)"
+  ]
+ },
+ {
+  "section": "App C: design details",
+  "claim": "AI-use juries kept (311 juries): H2 BF+0",
+  "paper": "1.4",
+  "recomputed": "1.44",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "BF$_{+0}$s of 2.0 (H1) and 1.4 (H2)"
+  ]
+ },
+ {
+  "section": "App C: model",
+  "claim": "0.2 / sqrt(2)",
+  "paper": "0.141",
+  "recomputed": "0.14142",
+  "verdict": "OK",
+  "comment": "The condition-effect prior SD fitted in 03_bayes.py (cond_priors).",
+  "tex": [
+   "normal(0, $0.2/\\sqrt{2} \\approx 0.141$)"
+  ]
+ },
+ {
+  "section": "App C: model",
+  "claim": "sum-coded transcript indicators",
+  "paper": "11",
+  "recomputed": "11",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "\\sum_{k=1}^{11}",
+   "c_{j1}, \\ldots, c_{j11}"
+  ]
+ },
+ {
+  "section": "App C: model",
+  "claim": "transcripts",
+  "paper": "12",
+  "recomputed": "12",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "sum-coded indicators of the 12 transcripts"
+  ]
+ },
+ {
+  "section": "App C: model",
+  "claim": "priors: normal(0, 0.2) contrast; normal(0, 0.5) on alpha and gamma; half-normal(0, 1) on sigma",
+  "paper": "",
+  "recomputed": "as preregistered",
+  "verdict": "NOTE",
+  "comment": "Model specification, fitted with exactly these priors in 03_bayes.py (shift_model).",
+  "tex": [
+   "implied normal(0, 0.2) prior",
+   "normal(0, 0.5) on $\\alpha$",
+   "half-normal(0, 1) on $\\sigma$"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "main fit passed at the default settings, no divergences",
+  "paper": "default; 0",
+  "recomputed": "step 1, 0 divergences",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "The main fit passed at the default settings"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "main fit: maximum R-hat",
+  "paper": "1.0004",
+  "recomputed": "1.0004 in this run; 1.0004 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "maximum $\\hat{R}$ 1.0004"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "main fit: minimum bulk ESS",
+  "paper": "36,372",
+  "recomputed": "36,372 in this run; 36,372 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "minimum bulk and tail ESS 36,372 and 26,274"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "main fit: minimum tail ESS",
+  "paper": "26,274",
+  "recomputed": "26,274 in this run; 26,274 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "minimum bulk and tail ESS 36,372 and 26,274"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "main fit: minimum per-chain E-BFMI",
+  "paper": "1.00",
+  "recomputed": "1.00 in this run; 1.00 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "minimum per-chain E-BFMI 1.00"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "further fits",
+  "paper": "8",
+  "recomputed": "8",
+  "verdict": "OK",
+  "comment": "Written as 'eight': prior halved and doubled, four seeds, log-odds outcome, AI-use juries kept.",
+  "tex": [
+   "The eight further fits also met the convergence criteria at the default settings"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "the eight further fits passed at the default settings, no divergences",
+  "paper": "default; 0",
+  "recomputed": "8 of 8 at the default settings, 0 divergences",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "there were no divergences, and the minimum per-chain E-BFMI was 0.97"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "random seeds beyond the main one",
+  "paper": "4",
+  "recomputed": "4",
+  "verdict": "OK",
+  "comment": "Written as 'four further random seeds'.",
+  "tex": [
+   "the main model at four further random seeds"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "further fits: maximum R-hat",
+  "paper": "1.0006",
+  "recomputed": "1.0006 in this run; 1.0006 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "the maximum $\\hat{R}$ was 1.0006"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "further fits: minimum bulk ESS",
+  "paper": "17,922",
+  "recomputed": "17,922 in this run; 17,922 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "the minimum bulk and tail ESS were 17,922 and 23,101"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "further fits: minimum tail ESS",
+  "paper": "23,101",
+  "recomputed": "23,101 in this run; 23,101 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "the minimum bulk and tail ESS were 17,922 and 23,101"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "further fits: minimum per-chain E-BFMI",
+  "paper": "0.97",
+  "recomputed": "0.97 in this run; 0.97 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific: the paper quotes the original run.",
+  "tex": [
+   "the minimum per-chain E-BFMI was 0.97"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "fits in all",
+  "paper": "9",
+  "recomputed": "9",
+  "verdict": "OK",
+  "comment": "Written as 'all nine fits'.",
+  "tex": [
+   "rank plots for all nine fits"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "H1 BF+0, kernel-density estimate",
+  "paper": "2.48",
+  "recomputed": "2.48 in this run; 2.48 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific at two decimals: the paper quotes the original run. This run's five seeds give 2.48 to 2.67 over both estimators (all 'anecdotal').",
+  "tex": [
+   "2.48 (H1)"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "H1 BF+0, logspline",
+  "paper": "2.60",
+  "recomputed": "2.60 in this run; 2.60 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific at two decimals: the paper quotes the original run. This run's five seeds give 2.48 to 2.67 over both estimators (all 'anecdotal').",
+  "tex": [
+   "against 2.60 and 1.34 from logspline"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "H2 BF+0, kernel-density estimate",
+  "paper": "1.32",
+  "recomputed": "1.32 in this run; 1.32 in the original run",
+  "verdict": "OK",
+  "comment": "Run-specific at two decimals: the paper quotes the original run. This run's five seeds give 1.32 to 1.47 over both estimators (all 'anecdotal').",
+  "tex": [
+   "1.32 (H2)"
+  ]
+ },
+ {
+  "section": "App C: fitting and diagnostics",
+  "claim": "H2 BF+0, logspline",
+  "paper": "1.34",
+  "recomputed": "1.36 in this run; 1.34 in the original run",
+  "verdict": "OK~",
+  "comment": "Run-specific at two decimals: the paper quotes the original run. This run's five seeds give 1.32 to 1.47 over both estimators (all 'anecdotal').",
+  "tex": [
+   "against 2.60 and 1.34 from logspline"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, control: observed",
+  "paper": "0.377",
+  "recomputed": "0.37673",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "SD & Control & 0.377* & [0.407, 0.559]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, control: PPI lower",
+  "paper": "0.407",
+  "recomputed": "0.4070",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "SD & Control & 0.377* & [0.407, 0.559]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, control: PPI upper",
+  "paper": "0.559",
+  "recomputed": "0.5583 (range over runs 0.5576 to 0.5590)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "SD & Control & 0.377* & [0.407, 0.559]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, control: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "SD & Control & 0.377* & [0.407, 0.559]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, exposure: observed",
+  "paper": "0.461",
+  "recomputed": "0.46052",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 0.461 & [0.407, 0.561]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, exposure: PPI lower",
+  "paper": "0.407",
+  "recomputed": "0.4070",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 0.461 & [0.407, 0.561]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, exposure: PPI upper",
+  "paper": "0.561",
+  "recomputed": "0.5616 (range over runs 0.5609 to 0.5630)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Exposure & 0.461 & [0.407, 0.561]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, exposure: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 0.461 & [0.407, 0.561]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, discussion: observed",
+  "paper": "0.548",
+  "recomputed": "0.54788",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 0.548 & [0.406, 0.560]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, discussion: PPI lower",
+  "paper": "0.406",
+  "recomputed": "0.4068 (range over runs 0.4056 to 0.4079)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Discussion & 0.548 & [0.406, 0.560]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, discussion: PPI upper",
+  "paper": "0.560",
+  "recomputed": "0.5609 (range over runs 0.5597 to 0.5623)",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "Discussion & 0.548 & [0.406, 0.560]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "SD, discussion: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 0.548 & [0.406, 0.560]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, control: observed",
+  "paper": "0.368",
+  "recomputed": "0.36792",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Share $>0$ & Control & .368* & [.462, .689]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, control: PPI lower",
+  "paper": "0.462",
+  "recomputed": "0.4623",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Share $>0$ & Control & .368* & [.462, .689]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, control: PPI upper",
+  "paper": "0.689",
+  "recomputed": "0.6887",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Share $>0$ & Control & .368* & [.462, .689]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, control: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Share $>0$ & Control & .368* & [.462, .689]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, exposure: observed",
+  "paper": "0.510",
+  "recomputed": "0.51000",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .510* & [.520, .750]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, exposure: PPI lower",
+  "paper": "0.520",
+  "recomputed": "0.5200",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .510* & [.520, .750]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, exposure: PPI upper",
+  "paper": "0.750",
+  "recomputed": "0.7500",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .510* & [.520, .750]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, exposure: outside (*) the interval",
+  "paper": "*",
+  "recomputed": "outside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & .510* & [.520, .750]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, discussion: observed",
+  "paper": "0.574",
+  "recomputed": "0.57426",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .574 & [.545, .762]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, discussion: PPI lower",
+  "paper": "0.545",
+  "recomputed": "0.5446",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .574 & [.545, .762]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, discussion: PPI upper",
+  "paper": "0.762",
+  "recomputed": "0.7624",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .574 & [.545, .762]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "share > 0, discussion: inside the interval",
+  "paper": "inside",
+  "recomputed": "inside",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & .574 & [.545, .762]"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "checks that failed, of six",
+  "paper": "3",
+  "recomputed": "3",
+  "verdict": "OK",
+  "comment": "Written as 'Three of the six'.",
+  "tex": [
+   "Three of the six checks failed"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "values the majority-shift score takes",
+  "paper": "7",
+  "recomputed": "7",
+  "verdict": "OK",
+  "comment": "Written as 'seven': -1, -2/3, -1/3, 0, 1/3, 2/3, 1.",
+  "tex": [
+   "The majority-shift score takes only seven values"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "juries scoring exactly zero, control (%)",
+  "paper": "38",
+  "recomputed": "37.74",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "38\\% in control, 26\\% in exposure and 15\\% in discussion"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "juries scoring exactly zero, exposure (%)",
+  "paper": "26",
+  "recomputed": "26",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "38\\% in control, 26\\% in exposure and 15\\% in discussion"
+  ]
+ },
+ {
+  "section": "App C: posterior predictive checks",
+  "claim": "juries scoring exactly zero, discussion (%)",
+  "paper": "15",
+  "recomputed": "14.85",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "38\\% in control, 26\\% in exposure and 15\\% in discussion"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "discussion - control: estimate",
+  "paper": "0.15",
+  "recomputed": "0.152",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "0.15 log-odds further toward their initial favourite than control juries (95\\% HDI [-0.01, +0.32], BF$_{+0}$ = 2.0)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "discussion - control: HDI lower",
+  "paper": "-0.01",
+  "recomputed": "-0.016",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "0.15 log-odds further toward their initial favourite than control juries (95\\% HDI [-0.01, +0.32], BF$_{+0}$ = 2.0)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "discussion - control: HDI upper",
+  "paper": "+0.32",
+  "recomputed": "0.322",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "0.15 log-odds further toward their initial favourite than control juries (95\\% HDI [-0.01, +0.32], BF$_{+0}$ = 2.0)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "discussion - control: BF+0",
+  "paper": "2.0",
+  "recomputed": "1.99",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "0.15 log-odds further toward their initial favourite than control juries (95\\% HDI [-0.01, +0.32], BF$_{+0}$ = 2.0)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "exposure - control: estimate",
+  "paper": "0.04",
+  "recomputed": "0.042",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "only 0.04 further ([-0.13, +0.21], BF$_{+0}$ = 0.34)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "exposure - control: HDI lower",
+  "paper": "-0.13",
+  "recomputed": "-0.127",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "only 0.04 further ([-0.13, +0.21], BF$_{+0}$ = 0.34)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "exposure - control: HDI upper",
+  "paper": "+0.21",
+  "recomputed": "0.211",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "only 0.04 further ([-0.13, +0.21], BF$_{+0}$ = 0.34)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "exposure - control: BF+0",
+  "paper": "0.34",
+  "recomputed": "0.334",
+  "verdict": "OK~",
+  "comment": "",
+  "tex": [
+   "only 0.04 further ([-0.13, +0.21], BF$_{+0}$ = 0.34)"
+  ]
+ },
+ {
+  "section": "App C: sensitivity (log-odds outcome)",
+  "claim": "contrast prior normal(0, 0.4)",
+  "paper": "",
+  "recomputed": "as fitted",
+  "verdict": "NOTE",
+  "comment": "Model specification (08_bayes_appendix.py, shift2_dlog).",
+  "tex": [
+   "(contrast prior normal(0, 0.4), as for H1\u2013H3 in Experiment 1)"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "control: usefulness item not asked",
+  "paper": "--",
+  "recomputed": "no answers in control",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & -- & 1.35 (0.76) & 1.27 & 1.42 & 1.20"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "control: pressure, mean",
+  "paper": "1.35",
+  "recomputed": "1.3492",
+  "verdict": "OK",
+  "comment": "n = 315",
+  "tex": [
+   "Control & -- & 1.35 (0.76) & 1.27 & 1.42 & 1.20"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "control: pressure, SD",
+  "paper": "0.76",
+  "recomputed": "0.7563",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Control & -- & 1.35 (0.76) & 1.27 & 1.42 & 1.20"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "control: pressure among jurors who moved toward",
+  "paper": "1.27",
+  "recomputed": "1.2692",
+  "verdict": "OK",
+  "comment": "n = 78",
+  "tex": [
+   "Control & -- & 1.35 (0.76) & 1.27 & 1.42 & 1.20"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "control: pressure among jurors who did not move",
+  "paper": "1.42",
+  "recomputed": "1.4225",
+  "verdict": "OK",
+  "comment": "n = 187",
+  "tex": [
+   "Control & -- & 1.35 (0.76) & 1.27 & 1.42 & 1.20"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "control: pressure among jurors who moved away",
+  "paper": "1.20",
+  "recomputed": "1.2000",
+  "verdict": "OK",
+  "comment": "n = 50",
+  "tex": [
+   "Control & -- & 1.35 (0.76) & 1.27 & 1.42 & 1.20"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: usefulness, mean",
+  "paper": "3.62",
+  "recomputed": "3.6221",
+  "verdict": "OK",
+  "comment": "n = 299",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: usefulness, SD",
+  "paper": "1.23",
+  "recomputed": "1.2320",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: pressure, mean",
+  "paper": "1.69",
+  "recomputed": "1.6923",
+  "verdict": "OK",
+  "comment": "n = 299",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: pressure, SD",
+  "paper": "1.05",
+  "recomputed": "1.0518",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: pressure among jurors who moved toward",
+  "paper": "1.53",
+  "recomputed": "1.5321",
+  "verdict": "OK",
+  "comment": "n = 109",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: pressure among jurors who did not move",
+  "paper": "1.71",
+  "recomputed": "1.7068",
+  "verdict": "OK",
+  "comment": "n = 133",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "exposure: pressure among jurors who moved away",
+  "paper": "1.96",
+  "recomputed": "1.9649",
+  "verdict": "OK",
+  "comment": "n = 57",
+  "tex": [
+   "Exposure & 3.62 (1.23) & 1.69 (1.05) & 1.53 & 1.71 & 1.96"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: usefulness, mean",
+  "paper": "3.92",
+  "recomputed": "3.9228",
+  "verdict": "OK",
+  "comment": "n = 298",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: usefulness, SD",
+  "paper": "1.05",
+  "recomputed": "1.0529",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: pressure, mean",
+  "paper": "1.74",
+  "recomputed": "1.7358",
+  "verdict": "OK",
+  "comment": "n = 299",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: pressure, SD",
+  "paper": "1.03",
+  "recomputed": "1.0267",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: pressure among jurors who moved toward",
+  "paper": "1.65",
+  "recomputed": "1.6496",
+  "verdict": "OK",
+  "comment": "n = 117",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: pressure among jurors who did not move",
+  "paper": "1.83",
+  "recomputed": "1.8268",
+  "verdict": "OK",
+  "comment": "n = 127",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "discussion: pressure among jurors who moved away",
+  "paper": "1.71",
+  "recomputed": "1.7091",
+  "verdict": "OK",
+  "comment": "n = 55",
+  "tex": [
+   "Discussion & 3.92 (1.05) & 1.74 (1.03) & 1.65 & 1.83 & 1.71"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "other jurors' perspectives rated more useful in discussion than in exposure",
+  "paper": "more useful",
+  "recomputed": "3.92 vs 3.62",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "'Most jurors reported no pressure'",
+  "paper": "most",
+  "recomputed": "control 78% answered 1, exposure 63% answered 1, discussion 58% answered 1",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "some pressure (rating above 1), discussion (%)",
+  "paper": "42",
+  "recomputed": "42.14",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "reported by 42\\% of discussion, 37\\% of exposure and 22\\% of control jurors"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "some pressure (rating above 1), exposure (%)",
+  "paper": "37",
+  "recomputed": "37.46",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "reported by 42\\% of discussion, 37\\% of exposure and 22\\% of control jurors"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "some pressure (rating above 1), control (%)",
+  "paper": "22",
+  "recomputed": "21.59",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "reported by 42\\% of discussion, 37\\% of exposure and 22\\% of control jurors"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "Spearman rho, pressure and own movement, control",
+  "paper": "+0.04",
+  "recomputed": "0.0354",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(Spearman $\\rho$ = +0.04, -0.14 and -0.02 in control, exposure and discussion)"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "Spearman rho, pressure and own movement, exposure",
+  "paper": "-0.14",
+  "recomputed": "-0.1370",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(Spearman $\\rho$ = +0.04, -0.14 and -0.02 in control, exposure and discussion)"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "Spearman rho, pressure and own movement, discussion",
+  "paper": "-0.02",
+  "recomputed": "-0.0210",
+  "verdict": "OK",
+  "comment": "",
+  "tex": [
+   "(Spearman $\\rho$ = +0.04, -0.14 and -0.02 in control, exposure and discussion)"
+  ]
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "'Reported pressure was not higher among jurors who moved toward their jury's initial majority'",
+  "paper": "not higher",
+  "recomputed": "in each condition the 'toward' mean is not the highest of the three",
+  "verdict": "OK",
+  "comment": "",
+  "tex": []
+ },
+ {
+  "section": "App C: exit survey",
+  "claim": "both items answered on a 1 to 5 scale",
+  "paper": "1-5",
+  "recomputed": "answers run 1-5 (useful) and 1-5 (pressure)",
+  "verdict": "OK",
+  "comment": "Range of the answers in the data; the endpoint labels are study materials.",
+  "tex": [
+   "(1, ``Not at all useful'' to 5, ``Very useful'')",
+   "(1, ``No pressure at all'' to 5, ``A lot of pressure'')",
+   "numeric 5-point scale",
+   "(a rating above 1)"
+  ]
+ }
+]

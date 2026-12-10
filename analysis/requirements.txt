@@ -1,0 +1,11 @@
+# Python 3.12. The versions below are the ones the results in results/ were produced with.
+# The Bayesian model fits (03_bayes.py, 08_bayes_appendix.py) depend on the first three: the paper reports them.
+bambi==0.17.2
+pymc==5.28.5
+arviz==0.23.4
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.10.9
+# Also needed, outside Python: R (4.2.2 was used) with the package logspline (2.1.22), and Rscript on the PATH.
